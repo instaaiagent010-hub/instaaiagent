@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18111207941229445",
-    "topic": "Lucknow News: मृत को जिंदा बताकर पांच दिन वेंटिलेटर पर रखा",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 18,
-    "posted_at": 1792866127,
-    "scored": false
-  },
-  {
     "media_id": "18133067197834033",
     "topic": "PM Modi congratulates Indian para-athletes after record 114-medal haul at Asian Para Games",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 20,
     "posted_at": 1795898304,
+    "scored": false
+  },
+  {
+    "media_id": "17998945269059957",
+    "topic": "India News Highlights, 28 November 2026: Rahul Gandhi calls delimitation bill BJP's 'escape plan'",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 22,
+    "posted_at": 1795904511,
     "scored": false
   }
 ]
