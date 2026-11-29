@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18142017190618315",
-    "topic": "ELECTION COMMISSION’S 16 LAKH APPEALS AGAINST JUDGE-CLEARED BENGAL VOTERS QUESTIONED: KBS SIDHU SEEKS PUBLIC ANSWERS, IN",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 7,
-    "posted_at": 1792914883,
-    "scored": false
-  },
-  {
     "media_id": "18012704675997991",
     "topic": "Farooq Abdullah’s Pakistan remark is a political self-goal and disservice to Kashmir",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 11,
     "posted_at": 1795950014,
+    "scored": false
+  },
+  {
+    "media_id": "18010014221790761",
+    "topic": "Breaking news live updates: MK Stalin stands firm on Delimitation Bill despite Congress-led INDIA bloc's appeal",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 16,
+    "posted_at": 1795970313,
     "scored": false
   }
 ]
