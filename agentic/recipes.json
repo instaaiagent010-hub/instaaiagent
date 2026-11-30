@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18137323807733348",
-    "topic": "Don’t bank on RBI alone: The investor protection gap in India’s banking system",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 8,
-    "posted_at": 1793001900,
-    "scored": false
-  },
-  {
     "media_id": "18109751795614604",
     "topic": "No. 28 | Who to Investigate, Who to Protect: Reading India's Police, Investigative Agencies, and Politics",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 12,
     "posted_at": 1796041094,
+    "scored": false
+  },
+  {
+    "media_id": "18343554352273567",
+    "topic": "India's GDP grows 7.9% in July-September quarter, surpasses RBI estimates",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 20,
+    "posted_at": 1796071204,
     "scored": false
   }
 ]
