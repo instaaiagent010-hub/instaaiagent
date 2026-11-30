@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17916431802501249",
-    "topic": "J&K Congress distances itself from Farooq Abdullah’s remarks on Pakistan",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 16,
-    "posted_at": 1792946808,
-    "scored": false
-  },
-  {
     "media_id": "18137323807733348",
     "topic": "Don’t bank on RBI alone: The investor protection gap in India’s banking system",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 12,
     "posted_at": 1796041002,
+    "scored": false
+  },
+  {
+    "media_id": "18105643214058969",
+    "topic": "'Don't Become Spoilsport': Kiren Rijiju's Appeal To Rahul Gandhi Over Women's Quota And Delimitation",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 12,
+    "posted_at": 1796041094,
     "scored": false
   }
 ]
