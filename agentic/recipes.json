@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18121476535937265",
-    "topic": "IIT-Kharagpur inks deal with alumni to set up India's first AI school",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 19,
-    "posted_at": 1793044716,
-    "scored": false
-  },
-  {
     "media_id": "18075844808477573",
     "topic": "Anthropic S-1 Confronts Doomsday: AI-Led Extinction To Weaponisation — Five Key Risks Explained",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 3,
     "posted_at": 1796094357,
+    "scored": false
+  },
+  {
+    "media_id": "17919138867550208",
+    "topic": "Access is key to ending AIDS, UN warns, in call to action",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 3,
+    "posted_at": 1796094447,
     "scored": false
   }
 ]
