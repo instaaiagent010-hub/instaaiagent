@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18075844808477573",
-    "topic": "Anthropic S-1 Confronts Doomsday: AI-Led Extinction To Weaponisation — Five Key Risks Explained",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 20,
-    "posted_at": 1793047481,
-    "scored": false
-  },
-  {
     "media_id": "17899309329395095",
     "topic": "SC Notice to Centre on News Publishers' Plea Challenging Data Protection Law",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 3,
     "posted_at": 1796094447,
+    "scored": false
+  },
+  {
+    "media_id": "18353852056253559",
+    "topic": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 3,
+    "posted_at": 1796094533,
     "scored": false
   }
 ]
