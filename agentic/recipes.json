@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17899309329395095",
-    "topic": "SC Notice to Centre on News Publishers' Plea Challenging Data Protection Law",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 8,
-    "posted_at": 1793089145,
-    "scored": false
-  },
-  {
     "media_id": "18103432856456528",
     "topic": "Watch: Abhishek Sharma's Om Namah Shivaya moment after record-breaking ton vs New Zealand",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 3,
     "posted_at": 1796094533,
+    "scored": false
+  },
+  {
+    "media_id": "18233742265334491",
+    "topic": "Digital tools fuel a new era of human trafficking, UN report reveals",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 3,
+    "posted_at": 1796094619,
     "scored": false
   }
 ]
