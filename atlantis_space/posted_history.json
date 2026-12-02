@@ -1,6 +1,5 @@
 {
   "titles": [
-    "jena-optronik is proud to partner with mda space for its first astro hp mission.",
     "welcome home, sophie adenot",
     "asteroid 164207 cardea (2004 gu9) aaj earth ke paas se guzrega — 154-344m",
     "spacex falcon 9 rocket to launch 27 starlink satellites into orbit from california",
@@ -299,10 +298,10 @@
     "teams lock in mission architecture for nasa’s sr-1 freedom",
     "georgia’s pecan belt",
     "launch preview: russian, chinese, and spacex rockets to launch space station missions",
-    "shades of autumn and winter in japan"
+    "shades of autumn and winter in japan",
+    "upcoming launch: kuaizhou 11 | dear-6 & dear-11"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2022/05/solar_orbiter_at_perihelion_26_march_2022/24071",
     "https://www.nasa.gov/wp-content/uploads/2026/10/spacex-35.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/navigation_documentary_filming_at_estec/2755394",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/space-minds-podcast-jhu-moon-2000-1500.jpg?fit=1024%2C768&ssl",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgia",
     "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
   ],
-  "updated": "2026-12-02T13:35:34.222585"
+  "updated": "2026-12-02T22:24:30.196346"
 }
