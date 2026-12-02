@@ -1,6 +1,5 @@
 {
   "titles": [
-    "exomars rover twin rehearses first drive",
     "jena-optronik is proud to partner with mda space for its first astro hp mission.",
     "welcome home, sophie adenot",
     "asteroid 164207 cardea (2004 gu9) aaj earth ke paas se guzrega — 154-344m",
@@ -299,10 +298,10 @@
     "bepicolombo successfully enters orbit of mercury, suffers orbit-altering software glitch",
     "teams lock in mission architecture for nasa’s sr-1 freedom",
     "georgia’s pecan belt",
-    "launch preview: russian, chinese, and spacex rockets to launch space station missions"
+    "launch preview: russian, chinese, and spacex rockets to launch space station missions",
+    "shades of autumn and winter in japan"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/2026-09-21-2349_3-TW-RGB-Sat2_1.5",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2022/05/solar_orbiter_at_perihelion_26_march_2022/24071",
     "https://www.nasa.gov/wp-content/uploads/2026/10/spacex-35.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/navigation_documentary_filming_at_estec/2755394",
@@ -601,7 +600,8 @@
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/HXkRNVOXsAAjwYz-scaled.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/georgia%E2%80%99s-pecan-belt/georgia",
-    "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg"
+    "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan"
   ],
-  "updated": "2026-11-25T11:49:07.201949"
+  "updated": "2026-12-02T13:35:34.222585"
 }
