@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18120089587948148",
-    "topic": "'We Should Not Have Some Kind Of Pre-Approvals': Justice Kaul",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 20,
-    "posted_at": 1793132553,
-    "scored": false
-  },
-  {
     "media_id": "18022482551946891",
     "topic": "Arnab makes landfall in India; Sri Lanka's weather improves",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 1,
     "posted_at": 1796259820,
+    "scored": false
+  },
+  {
+    "media_id": "18098187788167386",
+    "topic": "RBI MPC Meeting Day 2: Why Economists Expect A Repo Rate Hike On Friday?",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 9,
+    "posted_at": 1796290284,
     "scored": false
   }
 ]
