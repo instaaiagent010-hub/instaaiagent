@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18099202031106204",
-    "topic": "Council Poll Defeat, Apology To Supreme Court And Opposition Agitation Plans Under Fire",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 8,
-    "posted_at": 1793177930,
-    "scored": false
-  },
-  {
     "media_id": "18100499435416944",
     "topic": "MPW 2026: Here are the women leaders breaking barriers",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 9,
     "posted_at": 1796290368,
+    "scored": false
+  },
+  {
+    "media_id": "18154141369632118",
+    "topic": "Breaking the stigma: How India's Gen Z men are embracing therapy",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 9,
+    "posted_at": 1796290453,
     "scored": false
   }
 ]
