@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid 164207 cardea (2004 gu9) aaj earth ke paas se guzrega — 154-344m",
     "spacex falcon 9 rocket to launch 27 starlink satellites into orbit from california",
     "norway details funding allocation for second andøya launch pad",
     "an impact structure with legs",
@@ -299,10 +298,10 @@
     "launch preview: russian, chinese, and spacex rockets to launch space station missions",
     "shades of autumn and winter in japan",
     "upcoming launch: kuaizhou 11 | dear-6 & dear-11",
-    "apod: 2026 december 3 – the dragon’s egg"
+    "apod: 2026 december 3 – the dragon’s egg",
+    "cygnus crs ng-25 (s.s. james “jim” a. lovell) ne iss ke saath docking ki!"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/navigation_documentary_filming_at_estec/2755394",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/space-minds-podcast-jhu-moon-2000-1500.jpg?fit=1024%2C768&ssl",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/The-Exploration-Company-to-Test-Lunar-Hopper-Demonstrator-in-",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Satellite-1000.png",
@@ -601,7 +600,8 @@
     "https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cygnus2520enhanced_image_20190207032513.jpeg"
   ],
-  "updated": "2026-12-03T12:19:52.804676"
+  "updated": "2026-12-03T14:12:26.770227"
 }
