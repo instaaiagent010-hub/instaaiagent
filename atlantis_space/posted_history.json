@@ -1,6 +1,5 @@
 {
   "titles": [
-    "wildfire buckhorn 2, cassia, idaho — nasa eonet 13 oct",
     "ship 40 back at starbase after surprise reentry survival",
     "launch preview: falcon 9, zhuque-2e to launch during quiet week",
     "12 astronauts space mein hain — iss update 14 oct 2026",
@@ -299,10 +298,10 @@
     "spacex falcon 9 rocket to launch canadian radar-imaging satellites from cape canaveral",
     "flyby: solar orbiter venus flyby",
     "nasa volunteers tracked artemis ii, could help future missions",
-    "major storm soaks southern california"
+    "major storm soaks southern california",
+    "nasa, italy to provide update on moon base plans"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/floodwaters-overwhelm-thailand/thail",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/earth_from_space_namibia_s_biggest_salt_pan/275",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Crew12-splashdown-Keegan-300x200.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/04/55092272338_83965929d0_o-1776275319.jpg",
@@ -601,7 +600,8 @@
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png",
     "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurric"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurric",
+    "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
   ],
-  "updated": "2026-12-04T17:19:15.376799"
+  "updated": "2026-12-04T18:41:20.698627"
 }
