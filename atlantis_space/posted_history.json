@@ -1,6 +1,5 @@
 {
   "titles": [
-    "mars moon lander set to launch on 19 october",
     "asteroid 339714 (2005 st1) aaj earth ke paas se guzrega — 226-506m",
     "tb 26-08 complex modes in lightly damped structural systems:a two",
     "wildfire buckhorn 2, cassia, idaho — nasa eonet 13 oct",
@@ -299,10 +298,10 @@
     "cygnus crs ng-25 (s.s. james “jim” a. lovell) ne iss ke saath docking ki!",
     "curiosity blog, sols 5077-5083: investigating the layers",
     "astronaut installs irosa",
-    "spacex falcon 9 rocket to launch canadian radar-imaging satellites from cape canaveral"
+    "spacex falcon 9 rocket to launch canadian radar-imaging satellites from cape canaveral",
+    "flyby: solar orbiter venus flyby"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/crew12splashdown1.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/otter-2.png",
     "https://www.nasa.gov/wp-content/uploads/2023/04/mmx-mars-mission.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/floodwaters-overwhelm-thailand/thail",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cygnus2520enhanced_image_20190207032513.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___m",
     "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/solar_orbiter_v_image_20210930071353.png"
   ],
-  "updated": "2026-12-04T03:35:56.037120"
+  "updated": "2026-12-04T06:20:09.012611"
 }
