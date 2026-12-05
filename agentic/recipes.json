@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17963180016211956",
-    "topic": "Supreme Court refuses to mandate disclosure of AIF, FPI owners",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 18,
-    "posted_at": 1793299576,
-    "scored": false
-  },
-  {
     "media_id": "18112596649887974",
     "topic": "Leaders across India celebrate Karwa Chauth with tradition and devotion",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 16,
     "posted_at": 1796489171,
+    "scored": false
+  },
+  {
+    "media_id": "17919869208501368",
+    "topic": "'Growth Momentum Will Continue': FM Nirmala Sitharaman Says India Set For Strong FY27",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 16,
+    "posted_at": 1796489287,
     "scored": false
   }
 ]
