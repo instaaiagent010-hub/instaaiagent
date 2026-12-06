@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18183204076439596",
-    "topic": "Breaking Ground: Uttarakhand Chopper Crash, Shah's Challenge To Oppn, India's Poverty Decline & More",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1793370841,
-    "scored": false
-  },
-  {
     "media_id": "18192615019405688",
     "topic": "Breaking: TRAI releases draft guidelines for responsible use of AI in telecom networks and services, invites public comm",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 16,
     "posted_at": 1796575309,
+    "scored": false
+  },
+  {
+    "media_id": "18136943518794280",
+    "topic": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 21,
+    "posted_at": 1796590872,
     "scored": false
   }
 ]
