@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18192615019405688",
-    "topic": "Breaking: TRAI releases draft guidelines for responsible use of AI in telecom networks and services, invites public comm",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1793370931,
-    "scored": false
-  },
-  {
     "media_id": "18159332563508380",
     "topic": "Jaffna man arrested after returning from India released by court",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 21,
     "posted_at": 1796590872,
+    "scored": false
+  },
+  {
+    "media_id": "18101337122413500",
+    "topic": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 22,
+    "posted_at": 1796596830,
     "scored": false
   }
 ]
