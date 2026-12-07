@@ -1,6 +1,5 @@
 {
   "titles": [
-    "drilling down for the moon",
     "arianespace targets 23 nov ariane 6 return following reported turbopump fix",
     "upcoming launch: falcon 9 block 5 | bandwagon 5 (dedicated mid-inclination rideshare)",
     "chandra finds possible origin of ‘treble clef’ waves",
@@ -299,10 +298,10 @@
     "what’s happening in space policy december 6-12, 2026",
     "asteroid (2008 jy30) aaj earth ke paas se guzrega — 445-995m",
     "esa astronaut sophie adenot awarded french gold medal for national defence",
-    "nasa’s roman reveals milky way heart, home of monster black hole"
+    "nasa’s roman reveals milky way heart, home of monster black hole",
+    "nasa’s roman image of orion nebula showcases widespread star birth"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-11-15-28-41-818.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Meir-Adenot-day-before-EVA-300x200.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/antarctic-sea-ice-grows-to-its-2026-",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/webbhubble1026-scaled.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Astronaut-Sophie-Adenot-Awarded-French-Gold-Medal-for-Nat",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75"
   ],
-  "updated": "2026-12-07T21:45:23.347133"
+  "updated": "2026-12-07T22:14:37.557772"
 }
