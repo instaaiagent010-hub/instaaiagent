@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18274247230305585",
-    "topic": "Swiss capacity strain in India: CEO adds Zurich-Bengaluru flights; India becomes No. 2 market",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 18,
-    "posted_at": 1793384041,
-    "scored": false
-  },
-  {
     "media_id": "18136997890645076",
     "topic": "INDIA bloc says everyone united in protests, 'public impeachment' of CEC Gyanesh Kumar on Saturday",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 12,
     "posted_at": 1796645238,
+    "scored": false
+  },
+  {
+    "media_id": "18118519919129276",
+    "topic": "India rejects Pakistan's remarks on minorities, cites its 'abysmal' record of persecution",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 21,
+    "posted_at": 1796677839,
     "scored": false
   }
 ]
