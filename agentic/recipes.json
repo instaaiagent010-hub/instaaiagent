@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18108256010216868",
-    "topic": "Poland opposition accuses Tusk government of 'coup' as police surround top court",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 8,
-    "posted_at": 1793436720,
-    "scored": false
-  },
-  {
     "media_id": "18117257108025377",
     "topic": "Judicial challenge to India’s paternalistic anti-trafficking framework",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 19,
     "posted_at": 1796759659,
+    "scored": false
+  },
+  {
+    "media_id": "17981808888177185",
+    "topic": "1. After seeing the breaking news of \"All-Time No. 1!\", I just had to look into it",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 23,
+    "posted_at": 1796774033,
     "scored": false
   }
 ]
