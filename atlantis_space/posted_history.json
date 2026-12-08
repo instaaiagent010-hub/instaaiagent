@@ -1,6 +1,5 @@
 {
   "titles": [
-    "upcoming launch: falcon 9 block 5 | bandwagon 5 (dedicated mid-inclination rideshare)",
     "chandra finds possible origin of ‘treble clef’ waves",
     "how nasa is thinking about a moon base",
     "upcoming launch: h3-24 | martian moons exploration (mmx)",
@@ -299,10 +298,10 @@
     "esa astronaut sophie adenot awarded french gold medal for national defence",
     "nasa’s roman reveals milky way heart, home of monster black hole",
     "nasa’s roman image of orion nebula showcases widespread star birth",
-    "asteroid (2016 nv) aaj earth ke paas se guzrega — 284-634m"
+    "asteroid (2016 nv) aaj earth ke paas se guzrega — 284-634m",
+    "apod: 2026 december 8 – carina nebula complex from roman space telescope"
   ],
   "images": [
-    "https://spacepolicyonline.com/wp-content/uploads/2026/10/Meir-Adenot-day-before-EVA-300x200.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/antarctic-sea-ice-grows-to-its-2026-",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/webbhubble1026-scaled.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/mars_rover_rolls_down_the_ramp/27567393-1-eng-G",
@@ -601,7 +600,8 @@
     "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Astronaut-Sophie-Adenot-Awarded-French-Gold-Medal-for-Nat",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg"
   ],
-  "updated": "2026-12-08T04:53:15.744693"
+  "updated": "2026-12-08T11:34:28.245621"
 }
