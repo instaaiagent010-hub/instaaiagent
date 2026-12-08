@@ -1,6 +1,5 @@
 {
   "titles": [
-    "carbon fibre troubles force rocket lab to delay neutron debut to no earlier than 2027",
     "jaxa’s mmx mars mission readies for launch with two nasa instruments",
     "asteroid (2015 hh10) aaj earth ke paas se guzrega — 617-1381m",
     "blue origin is going all in on the new glenn rocket",
@@ -299,10 +298,10 @@
     "nasa’s mars rovers close out year of records, new science",
     "nasa’s perseverance views layered slopes of ‘singing canyon’",
     "nasa’s perseverance views boulder-strewn ‘idubi’ region",
-    "nasa’s imap reveals new structures at solar system’s edge"
+    "nasa’s imap reveals new structures at solar system’s edge",
+    "aitech and apl join sr-1 freedom ahead of nasa update"
   ],
   "images": [
-    "http://spaceflightnow.com/wp-content/uploads/2026/10/20261001-Vandenberg-File-Feature-Image.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Norway-Details-Funding-Allocation-for-Second-Andoya-Launch-Pa",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/an-impact-structure-with-legs/aus_sp",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/mmx_from_launch_to_phobos/27573728-1-eng-GB/MMX",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908.jpg"
   ],
-  "updated": "2026-12-08T21:51:55.791353"
+  "updated": "2026-12-08T22:54:03.550372"
 }
