@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18119316094977448",
-    "topic": "Anti-SIR protest live updates: VHP questions INDIA bloc rally timing; traffic curbs in Delhi on November 1",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 8,
-    "posted_at": 1793436508,
-    "scored": false
-  },
-  {
     "media_id": "18105029927375532",
     "topic": "Supreme Court Plea Challenges Definition Of \"Industry\" Under Industrial Relations Code, 2020",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 13,
     "posted_at": 1796737599,
+    "scored": false
+  },
+  {
+    "media_id": "18114417170185985",
+    "topic": "Akhilesh Yadav Ayodhya visit live: SP chief alleges voter roll manipulation ahead of elections, details poll promises",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 13,
+    "posted_at": 1796737716,
     "scored": false
   }
 ]
