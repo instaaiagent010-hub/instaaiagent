@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18105029927375532",
-    "topic": "Supreme Court Plea Challenges Definition Of \"Industry\" Under Industrial Relations Code, 2020",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 8,
-    "posted_at": 1793436616,
-    "scored": false
-  },
-  {
     "media_id": "18108256010216868",
     "topic": "Poland opposition accuses Tusk government of 'coup' as police surround top court",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 13,
     "posted_at": 1796737716,
+    "scored": false
+  },
+  {
+    "media_id": "17948017995365323",
+    "topic": "RBI Said to Reduce Offshore Currency Defense After Rupee Rally",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 19,
+    "posted_at": 1796759659,
     "scored": false
   }
 ]
