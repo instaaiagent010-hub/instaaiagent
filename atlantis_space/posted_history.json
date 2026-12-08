@@ -1,6 +1,5 @@
 {
   "titles": [
-    "isaias dims the gulf coast",
     "carbon fibre troubles force rocket lab to delay neutron debut to no earlier than 2027",
     "jaxa’s mmx mars mission readies for launch with two nasa instruments",
     "asteroid (2015 hh10) aaj earth ke paas se guzrega — 617-1381m",
@@ -299,10 +298,10 @@
     "upcoming launch: falcon 9 block 5 | oneweb 21",
     "nasa’s mars rovers close out year of records, new science",
     "nasa’s perseverance views layered slopes of ‘singing canyon’",
-    "nasa’s perseverance views boulder-strewn ‘idubi’ region"
+    "nasa’s perseverance views boulder-strewn ‘idubi’ region",
+    "nasa’s imap reveals new structures at solar system’s edge"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2026/10/welcome_home_sophie_adenot/27571908-1-eng-GB/We",
     "http://spaceflightnow.com/wp-content/uploads/2026/10/20261001-Vandenberg-File-Feature-Image.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Norway-Details-Funding-Allocation-for-Second-Andoya-Launch-Pa",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/an-impact-structure-with-legs/aus_sp",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg"
   ],
-  "updated": "2026-12-08T20:55:43.983762"
+  "updated": "2026-12-08T21:51:55.791353"
 }
