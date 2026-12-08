@@ -1,6 +1,5 @@
 {
   "titles": [
-    "upcoming launch: h3-24 | martian moons exploration (mmx)",
     "nasa satellites observe historic 2026 el niño",
     "isaias dims the gulf coast",
     "carbon fibre troubles force rocket lab to delay neutron debut to no earlier than 2027",
@@ -299,10 +298,10 @@
     "asteroid (2016 nv) aaj earth ke paas se guzrega — 284-634m",
     "apod: 2026 december 8 – carina nebula complex from roman space telescope",
     "upcoming launch: falcon 9 block 5 | oneweb 21",
-    "nasa’s mars rovers close out year of records, new science"
+    "nasa’s mars rovers close out year of records, new science",
+    "nasa’s perseverance views layered slopes of ‘singing canyon’"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/mars_rover_rolls_down_the_ramp/27567393-1-eng-G",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/jenaoptronik.png?fit=719%2C719&ssl=1",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2026/10/welcome_home_sophie_adenot/27571908-1-eng-GB/We",
     "http://spaceflightnow.com/wp-content/uploads/2026/10/20261001-Vandenberg-File-Feature-Image.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png"
   ],
-  "updated": "2026-12-08T17:13:48.239346"
+  "updated": "2026-12-08T19:21:39.871523"
 }
