@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18117257108025377",
-    "topic": "Judicial challenge to India’s paternalistic anti-trafficking framework",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 13,
-    "posted_at": 1793454856,
-    "scored": false
-  },
-  {
     "media_id": "18132434272699443",
     "topic": "INDIA bloc meets at Kharge's residence amid key developments",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 23,
     "posted_at": 1796774033,
+    "scored": false
+  },
+  {
+    "media_id": "18049303523834829",
+    "topic": "2026 Year-Ender: How Elections, Gen Z Protests And Delimitation Reshaped Indian Politics",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 1,
+    "posted_at": 1796780728,
     "scored": false
   }
 ]
