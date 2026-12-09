@@ -1,6 +1,5 @@
 {
   "titles": [
-    "i am artemis: allison mjoen",
     "astronaut spotlight: ravish malhotra — indian space hero",
     "press event: spacex crew-12 post-flight news conference",
     "nasa names stephen cash marshall space flight center director",
@@ -299,10 +298,10 @@
     "nasa, italian space agency partner to build, launch moon base habitat",
     "december 2026 satellite puzzler",
     "house and senate committees release new nasa authorization bill",
-    "california nonprofit, bioastra, reserves astronaut seat onboard starlab’s space station"
+    "california nonprofit, bioastra, reserves astronaut seat onboard starlab’s space station",
+    "a colorful view from the international space station"
   ],
   "images": [
-    "https://spacepolicyonline.com/wp-content/uploads/2026/07/Starship-intact-ocean-July-24-26-300x173.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2025/07/IMG_2367-scaled.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2023/03/iss068e027100.jpg",
     "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/10/david-streaks.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/07/png/epic_1b_20261207005516.png",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg"
   ],
-  "updated": "2026-12-09T17:40:38.392703"
+  "updated": "2026-12-09T20:39:33.441740"
 }
