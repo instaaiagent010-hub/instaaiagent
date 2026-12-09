@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18638695549038264",
-    "topic": "BREAKING: India add in-form pacer after Prasidh Krishna gets ruled out of NZ vs IND 2026 ODI series",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 17,
-    "posted_at": 1793467454,
-    "scored": false
-  },
-  {
     "media_id": "17917163724531408",
     "topic": "BREAKING: Poland Erupts As Tusk Faces Coup Accusations Over Constitutional Tribunal Takeover",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 15,
     "posted_at": 1796830724,
+    "scored": false
+  },
+  {
+    "media_id": "17921409837507730",
+    "topic": "A Democracy Cannot Stand Tall On An Expanded Roof If Its Foundation Is Crumbling",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 15,
+    "posted_at": 1796830822,
     "scored": false
   }
 ]
