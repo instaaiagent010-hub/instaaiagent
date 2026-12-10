@@ -1,6 +1,5 @@
 {
   "titles": [
-    "press event: us eva-100/101 preview news conference",
     "asteroid 144900 (2004 vg64) aaj earth ke paas se guzrega — 590-1318m",
     "apod: 2026 october 18 – sonified: eagle nebula pillars",
     "artemis ii heat shield after splashdown",
@@ -299,7 +298,8 @@
     "nasa’s chandra confirms record",
     "tropical cyclone kaani — nasa eonet 09 dec",
     "12 astronauts space mein hain — iss update 10 dec 2026",
-    "the catastrophic new glenn failure appears to have transformed blue origin"
+    "the catastrophic new glenn failure appears to have transformed blue origin",
+    "asteroid (2017 rd15) aaj earth ke paas se guzrega — 318-711m"
   ],
   "images": [
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/juice_navigation_camera_images_of_the_moon/2757",
@@ -603,5 +603,5 @@
     "https://www.nasa.gov/wp-content/uploads/2023/03/iss068e027100.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg"
   ],
-  "updated": "2026-12-10T01:59:28.143219"
+  "updated": "2026-12-10T04:52:21.656893"
 }
