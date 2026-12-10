@@ -1,6 +1,5 @@
 {
   "titles": [
-    "artemis ii heat shield after splashdown",
     "live coverage: spacex to launch starfall reentry capsule, 31 customer payloads on bandwagon-5 rideshare mission",
     "spacex working through starship flight 15 and 16 milestones",
     "apod: 2026 october 19 – treble clef: unusual x-ray hot radio source",
@@ -299,10 +298,10 @@
     "the catastrophic new glenn failure appears to have transformed blue origin",
     "asteroid (2017 rd15) aaj earth ke paas se guzrega — 318-711m",
     "a wet turnaround for the four corners",
-    "upcoming launch: angara 1.2 | kosmos (unknown payload)"
+    "upcoming launch: angara 1.2 | kosmos (unknown payload)",
+    "arrival: bepicolombo becomes first two-spacecraft mission at mercury"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/trebleclef.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/florida-student-downlink-oct-14.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/fires-arrive-in-the-amazon-rainfores",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-14-23-01-17-060.jpg",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2023/03/iss068e027100.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg",
+    "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys"
   ],
-  "updated": "2026-12-10T15:06:44.817329"
+  "updated": "2026-12-10T17:41:46.719226"
 }
