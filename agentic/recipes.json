@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18079667615725003",
-    "topic": "Salient points of the media address of BJP National Spokesperson Dr. Sambit Patra (M.P.)",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 19,
-    "posted_at": 1793475057,
-    "scored": false
-  },
-  {
     "media_id": "18148449796538123",
     "topic": "Finnable Appoints Shrimohan Yadav, Former RBI Chief General Manager, as Independent Director on its Board",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 6,
     "posted_at": 1796882558,
+    "scored": false
+  },
+  {
+    "media_id": "18139909310492918",
+    "topic": "US and India launch energy security partnership to expand trade and investment",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 17,
+    "posted_at": 1796924317,
     "scored": false
   }
 ]
