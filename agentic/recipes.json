@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18075878201735352",
-    "topic": "Anti-SIR protest live: 'Not going to let Gyanesh Kumar escape,' says Rahul Gandhi at mock Parliament impeachment event",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 17,
-    "posted_at": 1793467730,
-    "scored": false
-  },
-  {
     "media_id": "18079667615725003",
     "topic": "Salient points of the media address of BJP National Spokesperson Dr. Sambit Patra (M.P.)",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 3,
     "posted_at": 1796874044,
+    "scored": false
+  },
+  {
+    "media_id": "18064731083581229",
+    "topic": "Dollar Gets Stronger, Testing Time For Rupee? What The US Fed Rate Hike Means For India",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 6,
+    "posted_at": 1796882558,
     "scored": false
   }
 ]
