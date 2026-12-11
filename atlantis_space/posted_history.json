@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa’s simulated mars crew marks one year inside habitat",
     "nasa improves shock, vibration analysis",
     "the human fingerprint on earth’s water cycle",
     "mmx lifts off to mars’s moon phobos",
@@ -299,10 +298,10 @@
     "relativity plans second cape pad for terran r alongside expanded amazon leo deal",
     "more than 1000 nasa volunteers have co",
     "asteroid (2017 ya7) aaj earth ke paas se guzrega — 183-409m",
-    "propeller analysis"
+    "propeller analysis",
+    "basic object motion"
   ],
   "images": [
-    "https://europeanspaceflight.com/wp-content/uploads/2026/10/Arianespace-Targets-23-Nov-Ariane-6-Return-Following-Reported",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20251102082912.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/trebleclef-lg.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/space-minds-podcast-NASA-moon-2000-1500.jpg?fit=1024%2C768&ss",
@@ -601,7 +600,8 @@
     "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/1740",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_",
-    "https://www.nasa.gov/wp-content/uploads/2026/07/propeller-analysis-600x450-1.gif"
+    "https://www.nasa.gov/wp-content/uploads/2026/07/propeller-analysis-600x450-1.gif",
+    "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg"
   ],
-  "updated": "2026-12-11T16:10:50.882419"
+  "updated": "2026-12-11T18:39:08.950526"
 }
