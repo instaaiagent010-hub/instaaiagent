@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18218230657363157",
-    "topic": "India's October coal-fired power output jumps most in 3 years as hydro generation slumps",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1793543933,
-    "scored": false
-  },
-  {
     "media_id": "18397795408167749",
     "topic": "Aryna Sabalenka's pursuit for excellence fuels India's first female senior wrestling world champion Manisha Bhanwala",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 18,
     "posted_at": 1797014878,
+    "scored": false
+  },
+  {
+    "media_id": "18136924258754337",
+    "topic": "Swachh Bharat’s unfinished task",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 18,
+    "posted_at": 1797014965,
     "scored": false
   }
 ]
