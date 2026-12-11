@@ -1,6 +1,5 @@
 {
   "titles": [
-    "spacex working through starship flight 15 and 16 milestones",
     "apod: 2026 october 19 – treble clef: unusual x-ray hot radio source",
     "autumn paints poland’s bieszczady mountains",
     "falcon 9 set to launch bandwagon-5 rideshare mission from florida",
@@ -299,10 +298,10 @@
     "a wet turnaround for the four corners",
     "upcoming launch: angara 1.2 | kosmos (unknown payload)",
     "arrival: bepicolombo becomes first two-spacecraft mission at mercury",
-    "nasa’s space station research advances future moon, mars infrastructure"
+    "nasa’s space station research advances future moon, mars infrastructure",
+    "latest updates: bepicolombo&#039;s arrival at mercury"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/fires-arrive-in-the-amazon-rainfores",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-14-23-01-17-060.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/swarming_robots_to_tackle_space_debris/27577419",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/drilling_down_for_the_moon/27577973-1-eng-GB/Dr",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg",
     "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+    "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/1740"
   ],
-  "updated": "2026-12-10T19:23:42.919624"
+  "updated": "2026-12-11T01:54:07.269555"
 }
