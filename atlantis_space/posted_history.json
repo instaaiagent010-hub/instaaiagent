@@ -1,6 +1,5 @@
 {
   "titles": [
-    "apod: 2026 october 19 – treble clef: unusual x-ray hot radio source",
     "autumn paints poland’s bieszczady mountains",
     "falcon 9 set to launch bandwagon-5 rideshare mission from florida",
     "space materials lab marks 10 years of innovation",
@@ -299,10 +298,10 @@
     "upcoming launch: angara 1.2 | kosmos (unknown payload)",
     "arrival: bepicolombo becomes first two-spacecraft mission at mercury",
     "nasa’s space station research advances future moon, mars infrastructure",
-    "latest updates: bepicolombo&#039;s arrival at mercury"
+    "latest updates: bepicolombo&#039;s arrival at mercury",
+    "relativity plans second cape pad for terran r alongside expanded amazon leo deal"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-14-23-01-17-060.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/swarming_robots_to_tackle_space_debris/27577419",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/drilling_down_for_the_moon/27577973-1-eng-GB/Dr",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Arianespace-Targets-23-Nov-Ariane-6-Return-Following-Reported",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/angara25201.2_image_20190224012254.jpeg",
     "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys",
     "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
-    "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/1740"
+    "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/1740",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337.jpg"
   ],
-  "updated": "2026-12-11T01:54:07.269555"
+  "updated": "2026-12-11T03:09:28.861330"
 }
