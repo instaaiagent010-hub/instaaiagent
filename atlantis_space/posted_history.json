@@ -302,7 +302,6 @@
     "rollout: booster 24 cape arrival"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/isaias-dims-the-gulf-coast/isaias_bm",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-16-04-46-59-168.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Mars-Phobos-Deimos-NASA-300x154.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Blue-Origin-Upper-Stage-Facility-Still-Render.png",
@@ -601,7 +600,8 @@
     "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209001751.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_starship_image_20261212152617.jpg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_starship_image_20261212152617.jpg",
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210000831.png"
   ],
-  "updated": "2026-12-12T15:29:35.076641"
+  "updated": "2026-12-12T17:14:44.530042"
 }
