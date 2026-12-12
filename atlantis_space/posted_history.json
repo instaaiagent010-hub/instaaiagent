@@ -1,6 +1,5 @@
 {
   "titles": [
-    "anysignal to deliver space-to-earth communications for three reflect orbital missions",
     "nasa provides progress update on moon base rovers",
     "space rider test model lost following failed drop test",
     "upcoming launch: ceres-1s | unknown payload",
@@ -299,10 +298,10 @@
     "historical wind tunnel gallery",
     "rise of “rise”: nasa’s artemis ii mission’s beloved zgi, moon mascot",
     "what comes next for the space development agency",
-    "asteroid (2016 jh17) aaj earth ke paas se guzrega — 229-513m"
+    "asteroid (2016 jh17) aaj earth ke paas se guzrega — 229-513m",
+    "rollout: booster 24 cape arrival"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/el-ni%C3%B1o-is-underway/elnino_sen6",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/isaias-dims-the-gulf-coast/isaias_bm",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-16-04-46-59-168.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Mars-Phobos-Deimos-NASA-300x154.jpg",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg",
     "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209001751.png",
-    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%"
+    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_starship_image_20261212152617.jpg"
   ],
-  "updated": "2026-12-12T08:07:49.161723"
+  "updated": "2026-12-12T15:29:35.076641"
 }
