@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18080124461404539",
-    "topic": "Liverpool vs. Arsenal: Premier League 2026-27 Live Coverage & How to Watch",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 19,
-    "posted_at": 1793562950,
-    "scored": false
-  },
-  {
     "media_id": "18127156147918058",
     "topic": "Labor’s majority is suddenly in play as rate rise anger and One Nation surge",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 0,
     "posted_at": 1797036981,
+    "scored": false
+  },
+  {
+    "media_id": "18500122510110971",
+    "topic": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights expe",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 0,
+    "posted_at": 1797037071,
     "scored": false
   }
 ]
