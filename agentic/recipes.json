@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17973873948158121",
-    "topic": "US midterm elections: What a change in Congress could mean for India",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 9,
-    "posted_at": 1793613270,
-    "scored": false
-  },
-  {
     "media_id": "18152045899557989",
     "topic": "Finally Jagan Opens Up, Leans Towards INDIA Bloc!",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 0,
     "posted_at": 1797037158,
+    "scored": false
+  },
+  {
+    "media_id": "18118887284118716",
+    "topic": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 1,
+    "posted_at": 1797037248,
     "scored": false
   }
 ]
