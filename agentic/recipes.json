@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18127156147918058",
-    "topic": "Labor’s majority is suddenly in play as rate rise anger and One Nation surge",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 19,
-    "posted_at": 1793563036,
-    "scored": false
-  },
-  {
     "media_id": "17973873948158121",
     "topic": "US midterm elections: What a change in Congress could mean for India",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 0,
     "posted_at": 1797037071,
+    "scored": false
+  },
+  {
+    "media_id": "18108934232642901",
+    "topic": "Security Council LIVE: Syria’s fragile progress",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 0,
+    "posted_at": 1797037158,
     "scored": false
   }
 ]
