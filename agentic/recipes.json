@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18116702399039065",
-    "topic": "PM Modi to meet India's record-breaking Asian Para Games contingent on November 5",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 9,
-    "posted_at": 1793872340,
-    "scored": false
-  },
-  {
     "media_id": "17992264959096685",
     "topic": "India's passenger vehicle sales hit historic high of 5 lakh units in October",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 23,
     "posted_at": 1797118858,
+    "scored": false
+  },
+  {
+    "media_id": "18042500162889812",
+    "topic": "Bringing war-torn Gaza’s historic Firas Market back to life",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 4,
+    "posted_at": 1797137974,
     "scored": false
   }
 ]
