@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18129401125848052",
-    "topic": "Ranbir Kapoor and Yash's 'Ramayana' eyes record-breaking box office run",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 15,
-    "posted_at": 1793894039,
-    "scored": false
-  },
-  {
     "media_id": "18135546271758906",
     "topic": "The Virat Kohli Quiz: Which two Indians made their Test debut alongside Kohli?",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 6,
     "posted_at": 1797142419,
+    "scored": false
+  },
+  {
+    "media_id": "18123472973101703",
+    "topic": "Can the Supreme Court strike down gerrymandered seats?",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 6,
+    "posted_at": 1797142526,
     "scored": false
   }
 ]
