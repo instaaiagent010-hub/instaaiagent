@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa provides progress update on moon base rovers",
     "space rider test model lost following failed drop test",
     "upcoming launch: ceres-1s | unknown payload",
     "extratropical cyclone whips past iceland",
@@ -299,7 +298,8 @@
     "rise of “rise”: nasa’s artemis ii mission’s beloved zgi, moon mascot",
     "what comes next for the space development agency",
     "asteroid (2016 jh17) aaj earth ke paas se guzrega — 229-513m",
-    "rollout: booster 24 cape arrival"
+    "rollout: booster 24 cape arrival",
+    "asteroid (2013 jk14) aaj earth ke paas se guzrega — 24-55m"
   ],
   "images": [
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-16-04-46-59-168.jpg",
@@ -603,5 +603,5 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_starship_image_20261212152617.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210000831.png"
   ],
-  "updated": "2026-12-13T00:28:29.175678"
+  "updated": "2026-12-13T01:56:12.859023"
 }
