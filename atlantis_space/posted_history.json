@@ -1,6 +1,5 @@
 {
   "titles": [
-    "space rider test model lost following failed drop test",
     "upcoming launch: ceres-1s | unknown payload",
     "extratropical cyclone whips past iceland",
     "making spacex and tesla a single company has \"a lot of merit,\" musk says",
@@ -299,10 +298,10 @@
     "what comes next for the space development agency",
     "asteroid (2016 jh17) aaj earth ke paas se guzrega — 229-513m",
     "rollout: booster 24 cape arrival",
-    "asteroid (2013 jk14) aaj earth ke paas se guzrega — 24-55m"
+    "asteroid (2013 jk14) aaj earth ke paas se guzrega — 24-55m",
+    "starship flight 16 completes pre-flight testing as booster 24 arrives at ksc"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-16-04-46-59-168.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Mars-Phobos-Deimos-NASA-300x154.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Blue-Origin-Upper-Stage-Facility-Still-Render.png",
     "http://spaceflightnow.com/wp-content/uploads/2026/10/20261016-Blue-Origin-Map-of-Key-Facilities.png",
@@ -601,7 +600,8 @@
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/09/png/epic_1b_20261209001751.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_starship_image_20261212152617.jpg",
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210000831.png"
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/10/png/epic_1b_20261210000831.png",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg"
   ],
-  "updated": "2026-12-13T06:24:29.066176"
+  "updated": "2026-12-13T14:09:23.144896"
 }
