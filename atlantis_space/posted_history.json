@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2016 ln1) aaj earth ke paas se guzrega — 281-628m",
     "solstar provides wi-fi connectivity for nasa proximity operations demonstration",
     "nasa’s casals instrument bridges gaps in 3d maps of earth’s surface",
     "static fire: rs-25 engine test",
@@ -299,10 +298,10 @@
     "watch live: first starship booster bound for a florida launch rolls off at kennedy",
     "kazakhstan joins artemis accords as nasa reaches record signing year",
     "live coverage: spacex to launch satellites for the space force to aid tracking airborne targets",
-    "spacecraft landing: boeing starliner-1 landing"
+    "spacecraft landing: boeing starliner-1 landing",
+    "italy and nasa formalise agreement to build and launch lunar habitat"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/steve-cash-photo.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/orion_image_20231118102035.jpeg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg",
     "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/png/epic_1b_20261211002712.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/boeing2520starliner2520docking_image_20191210170411.j"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/boeing2520starliner2520docking_image_20191210170411.j",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-"
   ],
-  "updated": "2026-12-14T15:18:23.872806"
+  "updated": "2026-12-14T17:58:11.754407"
 }
