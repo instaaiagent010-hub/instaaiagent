@@ -1,6 +1,5 @@
 {
   "titles": [
-    "solstar provides wi-fi connectivity for nasa proximity operations demonstration",
     "nasa’s casals instrument bridges gaps in 3d maps of earth’s surface",
     "static fire: rs-25 engine test",
     "technomile recognized as a 2026 inc. power partner award winner",
@@ -299,10 +298,10 @@
     "kazakhstan joins artemis accords as nasa reaches record signing year",
     "live coverage: spacex to launch satellites for the space force to aid tracking airborne targets",
     "spacecraft landing: boeing starliner-1 landing",
-    "italy and nasa formalise agreement to build and launch lunar habitat"
+    "italy and nasa formalise agreement to build and launch lunar habitat",
+    "cyclones spinning in opposite directions"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/orion_image_20231118102035.jpeg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg",
     "https://blogs.nasa.gov/spacestation/wp-content/uploads/sites/240/2023/01/nasa-logo-web-rgb.png",
     "https://www.nasa.gov/wp-content/uploads/2026/10/ksc-20260411-navy01-0045orig-rotated.jpg",
@@ -601,7 +600,8 @@
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/11/png/epic_1b_20261211002712.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/boeing2520starliner2520docking_image_20191210170411.j",
-    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-"
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italy-and-NASA-Formalise-Agreement-to-Build-and-Launch-Lunar-",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg"
   ],
-  "updated": "2026-12-14T17:58:11.754407"
+  "updated": "2026-12-14T20:20:34.247369"
 }
