@@ -1,6 +1,5 @@
 {
   "titles": [
-    "apod: 2026 october 22 – the first green star, wd j1330+6435",
     "fires char new guinea",
     "stars brewing in a nebulous cauldron",
     "moon crane to take a load off lunar landers",
@@ -299,10 +298,10 @@
     "upcoming launch: kinetica 1 | unknown payload",
     "astronaut spotlight: ravish malhotra — indian space hero",
     "many shades of lake magadi",
-    "kazakhstan joins the artemis accords"
+    "kazakhstan joins the artemis accords",
+    "how did a secret dust help blindly test bepicolombo’s instruments?"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/trebleclef.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/autumn-paints-poland's-bieszczady-mo",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/8194EC01-F52C-4218-BDD9-A460FAF2AB63.jpeg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/the_esa-ral_advanced_manufacturing_lab_marks_10",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ravish2520malhotra_image_20181201174749.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagad",
-    "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg"
+    "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
+    "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972"
   ],
-  "updated": "2026-12-15T09:13:50.823180"
+  "updated": "2026-12-15T11:17:58.203772"
 }
