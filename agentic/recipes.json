@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18114062039266922",
-    "topic": "India survive New Zealand scare in rain-hit thriller, take 2-0 lead after four-run DLS victory in 2nd ODI",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1794061459,
-    "scored": false
-  },
-  {
     "media_id": "17946194310087201",
     "topic": "India News Live Updates, 6 November 2026: PM Narendra Modi extends Diwali greetings",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 6,
     "posted_at": 1797402897,
+    "scored": false
+  },
+  {
+    "media_id": "18142367410638886",
+    "topic": "Supreme Court rejects petition challenging insertion of 'secular', 'socialist' to Constitution's Preamble",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 7,
+    "posted_at": 1797407054,
     "scored": false
   }
 ]
