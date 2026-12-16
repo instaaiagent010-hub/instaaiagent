@@ -1,6 +1,5 @@
 {
   "titles": [
-    "spot the craters",
     "asteroid (2007 us12) aaj earth ke paas se guzrega — 100-223m",
     "nasa artemis update: sls stacking, sortie suit, dual 2028 paths",
     "nasa updates lander plans for moon landings, finally solves long-festering orion issue",
@@ -299,10 +298,10 @@
     "aqua satellite eyes punjab fires",
     "nasa’s hubble catches an exploding star",
     "seagate space and leap partner to expand offshore launch capabilities",
-    "osiris"
+    "osiris",
+    "distant view of earth’s shining oceans aids nasa habitable world hunt"
   ],
   "images": [
-    "https://europeanspaceflight.com/wp-content/uploads/2026/10/Space-Rider-Test-Model-Lost-Following-Failed-Drop-Test.webp",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ceres-1s_image_20230905114324.jpeg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-ice",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/ind",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.j",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/04/seagate-1.png?fit=414%2C414&ssl=1",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_Double"
   ],
-  "updated": "2026-12-16T18:07:47.143636"
+  "updated": "2026-12-16T19:16:11.656681"
 }
