@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18121736104973979",
-    "topic": "One worker dies, six injured in fire following explosion at Oil India facility in Assam's Dibrugarh",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 23,
-    "posted_at": 1794006884,
-    "scored": false
-  },
-  {
     "media_id": "18122387221955133",
     "topic": "Tata Power's $650 million debt battle: Why Singapore court ordered seizure, sale of shares in local firm",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 22,
     "posted_at": 1797372874,
+    "scored": false
+  },
+  {
+    "media_id": "17970558270230290",
+    "topic": "India face Sri Lanka challenge as series history beckons",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 3,
+    "posted_at": 1797391564,
     "scored": false
   }
 ]
