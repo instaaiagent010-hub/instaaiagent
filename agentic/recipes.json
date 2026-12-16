@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18131296648865079",
-    "topic": "Rain has the last say as India beats New Zealand by 4 runs in the 2nd ODI",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 19,
-    "posted_at": 1794080322,
-    "scored": false
-  },
-  {
     "media_id": "18508884049099419",
     "topic": "India news Live Updates, 8 November 2026: Agitation against CEC will go on till he is removed, says Congress",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 23,
     "posted_at": 1797462627,
+    "scored": false
+  },
+  {
+    "media_id": "18160493341556575",
+    "topic": "Zero-duty exports to protected farmers: Key questions on India",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 23,
+    "posted_at": 1797462714,
     "scored": false
   }
 ]
