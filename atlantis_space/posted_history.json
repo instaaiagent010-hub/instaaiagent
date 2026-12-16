@@ -1,6 +1,5 @@
 {
   "titles": [
-    "iss receives new cargo from dragon as crew-12 hands over to crew-13",
     "upcoming launch: long march 6a | yaogan 50-03",
     "esa director “not sure” themis will make its first flight in 2026",
     "spot the craters",
@@ -299,10 +298,10 @@
     "esa makes “historic decision” for future spaceflight",
     "making an impact: johnson recognizes fall 2026 interns and mentors",
     "asteroid (2012 tq256) aaj earth ke paas se guzrega — 130-290m",
-    "aqua satellite eyes punjab fires"
+    "aqua satellite eyes punjab fires",
+    "nasa’s hubble catches an exploding star"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/galileo_second_generation_radiofrequency_output",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/AnySignal_GoogleBusinessProfile.png?fit=720%2C720&ssl=1",
     "https://www.nasa.gov/wp-content/uploads/2026/10/moon-base-update-oct-1.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Space-Rider-Test-Model-Lost-Following-Failed-Drop-Test.webp",
@@ -601,7 +600,8 @@
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/13/png/epic_1b_20261213010436.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/ind"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/ind",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.j"
   ],
-  "updated": "2026-12-16T13:52:50.464746"
+  "updated": "2026-12-16T15:28:32.491869"
 }
