@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid 529819 (2010 pm58) aaj earth ke paas se guzrega — 179-400m",
     "orbital insertion: bepicolombo mercury orbit insertion",
     "asteroid (1998 wl4) aaj earth ke paas se guzrega — 336-752m",
     "eva: us eva-100",
@@ -299,10 +298,10 @@
     "distant view of earth’s shining oceans aids nasa habitable world hunt",
     "eic: bioscape – tracking biodiversity using nasa satellites",
     "nasa’s roman space telescope unveils its first images next week – and you can claim a pixel!",
-    "terra’s parting shot"
+    "terra’s parting shot",
+    "perseverance update: thirty scientists, two maps, one crater rim"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2026/10/finding_our_way_inside_the_galileo_project_1_a_",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/rsz_nasa_solstar_momentus_iridium_proximity_operation_render_",
     "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/ice",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rs-25_engine_te_image_20240111163044.jpeg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_Double",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.j",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseveran"
   ],
-  "updated": "2026-12-17T06:55:56.222539"
+  "updated": "2026-12-17T08:48:55.205667"
 }
