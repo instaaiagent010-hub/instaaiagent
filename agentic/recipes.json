@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18118455851329013",
-    "topic": "India's art market has found its buyers. Now it needs patrons willing to back artists",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 9,
-    "posted_at": 1794130270,
-    "scored": false
-  },
-  {
     "media_id": "17974688496170654",
     "topic": "The Fetish Of Democracy",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 14,
     "posted_at": 1797518957,
+    "scored": false
+  },
+  {
+    "media_id": "17868198195696399",
+    "topic": "India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 18,
+    "posted_at": 1797530660,
     "scored": false
   }
 ]
