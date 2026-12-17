@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17977309227170650",
-    "topic": "India news Live Updates, 8 November 2026: Karnataka tests petrol samples at 67 locations amid ethanol-blending row",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1794148465,
-    "scored": false
-  },
-  {
     "media_id": "18177075976454184",
     "topic": "Political parties: Open your books",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 18,
     "posted_at": 1797530746,
+    "scored": false
+  },
+  {
+    "media_id": "17983440543172307",
+    "topic": "India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 19,
+    "posted_at": 1797537337,
     "scored": false
   }
 ]
