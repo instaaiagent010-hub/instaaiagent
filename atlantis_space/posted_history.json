@@ -1,6 +1,5 @@
 {
   "titles": [
-    "eva: us eva-100",
     "nasa is full steam ahead on artemis iii, iv and v",
     "possible roberts road expansion as spacex pushes for flight 16",
     "upcoming launch: gslv mk ii | irnss-1l (nvs-03)",
@@ -299,10 +298,10 @@
     "terra’s parting shot",
     "perseverance update: thirty scientists, two maps, one crater rim",
     "upcoming launch: ariane 62 | metop-sg b1",
-    "italian regulator suspends review of iceye’s €2 billion avio takeover bid"
+    "italian regulator suspends review of iceye’s €2 billion avio takeover bid",
+    "esa to develop crew transport in search of increased space autonomy, seeks new use for gateway hardware"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rs-25_engine_te_image_20240111163044.jpeg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/TechnoMile-Horizontal-Logo-scaled.png?fit=1024%2C153&ssl=1",
     "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/jpl90collage-v3-jpg-16x9-1.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseveran",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
-    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Bil"
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Bil",
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_stati"
   ],
-  "updated": "2026-12-17T12:03:28.808096"
+  "updated": "2026-12-17T14:12:35.812351"
 }
