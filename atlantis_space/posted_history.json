@@ -1,6 +1,5 @@
 {
   "titles": [
-    "possible roberts road expansion as spacex pushes for flight 16",
     "upcoming launch: gslv mk ii | irnss-1l (nvs-03)",
     "2026 october 26 – m42: the great nebula in orion",
     "asteroid (2002 ta69) aaj earth ke paas se guzrega — 521-1164m",
@@ -299,10 +298,10 @@
     "upcoming launch: ariane 62 | metop-sg b1",
     "italian regulator suspends review of iceye’s €2 billion avio takeover bid",
     "esa to develop crew transport in search of increased space autonomy, seeks new use for gateway hardware",
-    "spacecraft relocation: crew-13 crew dragon relocation"
+    "spacecraft relocation: crew-13 crew dragon relocation",
+    "spirit electronics aligns with forwardedge asic to strengthen its domestic semiconductor ecosystem"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/jpl90collage-v3-jpg-16x9-1.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/green_wd_mark-garlick_annotated2.",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/new-guinea-on-fire/papuanewguinea_vi",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Bil",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_stati",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg",
+    "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&ssl=1"
   ],
-  "updated": "2026-12-17T15:31:42.582471"
+  "updated": "2026-12-17T16:29:20.167766"
 }
