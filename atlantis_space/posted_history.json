@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (1998 wl4) aaj earth ke paas se guzrega — 336-752m",
     "eva: us eva-100",
     "nasa is full steam ahead on artemis iii, iv and v",
     "possible roberts road expansion as spacex pushes for flight 16",
@@ -299,10 +298,10 @@
     "nasa’s roman space telescope unveils its first images next week – and you can claim a pixel!",
     "terra’s parting shot",
     "perseverance update: thirty scientists, two maps, one crater rim",
-    "upcoming launch: ariane 62 | metop-sg b1"
+    "upcoming launch: ariane 62 | metop-sg b1",
+    "italian regulator suspends review of iceye’s €2 billion avio takeover bid"
   ],
   "images": [
-    "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/extratropical-cyclone-whips-past-iceland/ice",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/rs-25_engine_te_image_20240111163044.jpeg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/TechnoMile-Horizontal-Logo-scaled.png?fit=1024%2C153&ssl=1",
     "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafi",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseveran",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Bil"
   ],
-  "updated": "2026-12-17T10:57:53.311030"
+  "updated": "2026-12-17T12:03:28.808096"
 }
