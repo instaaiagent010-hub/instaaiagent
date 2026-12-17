@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa is full steam ahead on artemis iii, iv and v",
     "possible roberts road expansion as spacex pushes for flight 16",
     "upcoming launch: gslv mk ii | irnss-1l (nvs-03)",
     "2026 october 26 – m42: the great nebula in orion",
@@ -299,10 +298,10 @@
     "perseverance update: thirty scientists, two maps, one crater rim",
     "upcoming launch: ariane 62 | metop-sg b1",
     "italian regulator suspends review of iceye’s €2 billion avio takeover bid",
-    "esa to develop crew transport in search of increased space autonomy, seeks new use for gateway hardware"
+    "esa to develop crew transport in search of increased space autonomy, seeks new use for gateway hardware",
+    "spacecraft relocation: crew-13 crew dragon relocation"
   ],
   "images": [
-    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/TechnoMile-Horizontal-Logo-scaled.png?fit=1024%2C153&ssl=1",
     "https://www.nasa.gov/wp-content/uploads/2026/10/iss075e0190239orig.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/jpl90collage-v3-jpg-16x9-1.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/green_wd_mark-garlick_annotated2.",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseveran",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/ariane_62_lifto_image_20240711132056.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Italian-Regulator-Temporarily-Suspends-Review-of-ICEYEs-2-Bil",
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_stati"
+    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_stati",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_dm-2_cre_image_20200504065311.jpeg"
   ],
-  "updated": "2026-12-17T14:12:35.812351"
+  "updated": "2026-12-17T15:31:42.582471"
 }
