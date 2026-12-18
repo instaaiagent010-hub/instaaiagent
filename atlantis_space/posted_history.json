@@ -1,6 +1,5 @@
 {
   "titles": [
-    "first light: hera resolves two asteroids instead of one",
     "craft prospect kicks off perseus project to advance optical communications for space",
     "asteroid (2019 uq6) aaj earth ke paas se guzrega — 19-43m",
     "a small star is eating a brown dwarf so slowly that the meal could last billions of years, and the two orbit each other ",
@@ -299,10 +298,10 @@
     "rocket report: europe reuse plans keep flailing, can we fix the launch crisis?",
     "evidence stacks up: nasa’s webb details some of first stars to form",
     "mars aerial and ground global intelligent explorer (maggie)",
-    "the ribbon: structure free sail for solar polar observation"
+    "the ribbon: structure free sail for solar polar observation",
+    "space station festivities"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/ESA-Director-22Not-Sure22-Themis-Will-Make-Its-First-Flight-i",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/spot_the_craters/27589258-1-eng-GB/Spot_the_cra",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-24-03-48-44-239.jpg",
@@ -601,7 +600,8 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7",
     "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
   ],
-  "updated": "2026-12-18T17:04:35.643944"
+  "updated": "2026-12-18T18:31:08.440856"
 }
