@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18103829186380827",
-    "topic": "Two cruise missiles intercepted in Riyadh and southern regions, coalition says",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1794148720,
-    "scored": false
-  },
-  {
     "media_id": "18080811392744346",
     "topic": "Why Atal Bihari Vajpayee government dropped a terror law clause",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 8,
     "posted_at": 1797583410,
+    "scored": false
+  },
+  {
+    "media_id": "18039802175911552",
+    "topic": "Breaking news live: Congress chief Kharge, Rahul huddle at 24, Akbar Road to finalise winter session strategy",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 14,
+    "posted_at": 1797603703,
     "scored": false
   }
 ]
