@@ -1,6 +1,5 @@
 {
   "titles": [
-    "esa procures four new galileo second generation satellites",
     "first light: hera resolves two asteroids instead of one",
     "craft prospect kicks off perseus project to advance optical communications for space",
     "asteroid (2019 uq6) aaj earth ke paas se guzrega — 19-43m",
@@ -299,10 +298,10 @@
     "esa cancels one gateway module and explores lunar surface role for another",
     "rocket report: europe reuse plans keep flailing, can we fix the launch crisis?",
     "evidence stacks up: nasa’s webb details some of first stars to form",
-    "mars aerial and ground global intelligent explorer (maggie)"
+    "mars aerial and ground global intelligent explorer (maggie)",
+    "the ribbon: structure free sail for solar polar observation"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/iss075e0226575orig-scaled.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/ESA-Director-22Not-Sure22-Themis-Will-Make-Its-First-Flight-i",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/spot_the_craters/27589258-1-eng-GB/Spot_the_cra",
@@ -601,7 +600,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Rol",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png"
   ],
-  "updated": "2026-12-18T16:03:41.986239"
+  "updated": "2026-12-18T17:04:35.643944"
 }
