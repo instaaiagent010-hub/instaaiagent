@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18154866712550184",
-    "topic": "BREAKING: Riyadh Under Attack! Houthis Strike Saudi's Aramco Tower and King Khalid International Airport",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 17,
-    "posted_at": 1794246890,
-    "scored": false
-  },
-  {
     "media_id": "18132564745692306",
     "topic": "India and Ukraine leaders discuss conflict and bilateral cooperation in phone call",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 18,
     "posted_at": 1797617573,
+    "scored": false
+  },
+  {
+    "media_id": "18244378381320441",
+    "topic": "PMLA Proceedings Cannot Survive Acquittal in Predicate Offence: Karnataka HC",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 20,
+    "posted_at": 1797624110,
     "scored": false
   }
 ]
