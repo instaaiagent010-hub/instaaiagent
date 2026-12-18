@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18177075976454184",
-    "topic": "Political parties: Open your books",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1794148551,
-    "scored": false
-  },
-  {
     "media_id": "17967219042245763",
     "topic": "Former CJI D.Y. Chandrachud's Legacy: Administration, Collegium and the Public Narrative",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 19,
     "posted_at": 1797537337,
+    "scored": false
+  },
+  {
+    "media_id": "17909741793354712",
+    "topic": "Breaking news live: At World Hindu Congress in Mumbai, Mohan Bhagwat calls for unity, strength and discipline",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 8,
+    "posted_at": 1797583321,
     "scored": false
   }
 ]
