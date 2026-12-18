@@ -1,6 +1,5 @@
 {
   "titles": [
-    "a-81 reaches south georgia",
     "how a johnson mentor shapes the next generation of nasa talent",
     "esa procures four new galileo second generation satellites",
     "first light: hera resolves two asteroids instead of one",
@@ -299,10 +298,10 @@
     "perseverance update: the martian graffiti artist",
     "spacex places first starship booster on florida launch pad ahead of testing",
     "esa cancels one gateway module and explores lunar surface role for another",
-    "rocket report: europe reuse plans keep flailing, can we fix the launch crisis?"
+    "rocket report: europe reuse plans keep flailing, can we fix the launch crisis?",
+    "evidence stacks up: nasa’s webb details some of first stars to form"
   ],
   "images": [
-    "https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2026/10/350th_esa_council_media_information_session/275",
     "https://spacepolicyonline.com/wp-content/uploads/2026/04/A2-Earthset-Apr-6-26-1-300x200.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/iss075e0226575orig-scaled.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Rol",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7"
   ],
-  "updated": "2026-12-18T13:34:10.530525"
+  "updated": "2026-12-18T15:10:58.018562"
 }
