@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18080811392744346",
-    "topic": "Why Atal Bihari Vajpayee government dropped a terror law clause",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 18,
-    "posted_at": 1794161280,
-    "scored": false
-  },
-  {
     "media_id": "18116079917275484",
     "topic": "Just Like That | The Smokescreen of Tradition: The Diwali Cracker Dilemma",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 14,
     "posted_at": 1797603703,
+    "scored": false
+  },
+  {
+    "media_id": "18186628825439028",
+    "topic": "SC seeks Centre's response over identification of journalists",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 14,
+    "posted_at": 1797603790,
     "scored": false
   }
 ]
