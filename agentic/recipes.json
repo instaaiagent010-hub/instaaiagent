@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17967219042245763",
-    "topic": "Former CJI D.Y. Chandrachud's Legacy: Administration, Collegium and the Public Narrative",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 14,
-    "posted_at": 1794148635,
-    "scored": false
-  },
-  {
     "media_id": "18103829186380827",
     "topic": "Two cruise missiles intercepted in Riyadh and southern regions, coalition says",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 8,
     "posted_at": 1797583321,
+    "scored": false
+  },
+  {
+    "media_id": "18137850559790879",
+    "topic": "India News Updates, 17 December 2026 | 33 confirmed dead, 25 still missing after Bengal mine blast",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 8,
+    "posted_at": 1797583410,
     "scored": false
   }
 ]
