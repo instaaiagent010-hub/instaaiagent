@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18093281267239490",
-    "topic": "Cabinet approves MoU with India for 100 new Suwa Seriya ambulances",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 10,
-    "posted_at": 1794306878,
-    "scored": false
-  },
-  {
     "media_id": "18091396826265441",
     "topic": "Workers’ struggles escalate across India amid youth-led protests over Modi government’s purging of electoral rolls",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 17,
     "posted_at": 1797700861,
+    "scored": false
+  },
+  {
+    "media_id": "18131247343992921",
+    "topic": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 17,
+    "posted_at": 1797700950,
     "scored": false
   }
 ]
