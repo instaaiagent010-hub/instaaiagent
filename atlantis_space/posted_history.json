@@ -1,6 +1,5 @@
 {
   "titles": [
-    "a small star is eating a brown dwarf so slowly that the meal could last billions of years, and the two orbit each other ",
     "nasa invites media to crew completion of yearlong mars simulation",
     "curiosity blog, sols 5043-5049: preparing to drill at ‘nazca’",
     "the land of the standing",
@@ -299,10 +298,10 @@
     "the ribbon: structure free sail for solar polar observation",
     "space station festivities",
     "upcoming launch: long march 6a | yaogan 50-05",
-    "tilt-wing test rig test 1 (twtr1) performance data"
+    "tilt-wing test rig test 1 (twtr1) performance data",
+    "senate clears nasa authorization, now to the president"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-10-24-03-48-44-239.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/centaur.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bepicolombo_at__image_20240306080108.jpeg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/group-300x167.jpg",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png",
     "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
+    "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg"
   ],
-  "updated": "2026-12-19T05:53:23.726801"
+  "updated": "2026-12-19T08:10:38.364048"
 }
