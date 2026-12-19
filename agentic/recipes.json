@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18141610270731320",
-    "topic": "Breaking News LIVE Updates: Tamil Nadu CM Vijay convened crucial meet of TVK legislators",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 10,
-    "posted_at": 1794306773,
-    "scored": false
-  },
-  {
     "media_id": "18093281267239490",
     "topic": "Cabinet approves MoU with India for 100 new Suwa Seriya ambulances",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 17,
     "posted_at": 1797700772,
+    "scored": false
+  },
+  {
+    "media_id": "17934099663429176",
+    "topic": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 17,
+    "posted_at": 1797700861,
     "scored": false
   }
 ]
