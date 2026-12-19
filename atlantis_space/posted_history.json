@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa invites media to crew completion of yearlong mars simulation",
     "curiosity blog, sols 5043-5049: preparing to drill at ‘nazca’",
     "the land of the standing",
     "asteroid (2003 rl10) aaj earth ke paas se guzrega — 323-721m",
@@ -299,10 +298,10 @@
     "space station festivities",
     "upcoming launch: long march 6a | yaogan 50-05",
     "tilt-wing test rig test 1 (twtr1) performance data",
-    "senate clears nasa authorization, now to the president"
+    "senate clears nasa authorization, now to the president",
+    "uk government’s ownership stake in saxavord revealed to be around 35%"
   ],
   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/centaur.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/bepicolombo_at__image_20240306080108.jpeg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/group-300x167.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Gigabay-and-the-VAB-Julia-2-scaled.jpg",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_6a__image_20251209050223.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
-    "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg"
+    "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
+    "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Aro"
   ],
-  "updated": "2026-12-19T08:10:38.364048"
+  "updated": "2026-12-19T09:45:41.409483"
 }
