@@ -302,7 +302,6 @@
     "live coverage: spacex attempts full rocket recovery with starship flight 16"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk252_image_20240101090337.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/october/OrionSword_Palaia_2000.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Australia-Counters-ESAs-Offer-for-Mission-to-ISS-for-Bennell-",
     "https://www.nasa.gov/wp-content/uploads/2026/10/mou10242026.jpg",
@@ -601,7 +600,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Aro",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/17/png/epic_1b_20261217000831.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/png/epic_1b_20261218002713.png"
   ],
-  "updated": "2026-12-20T15:34:36.021902"
+  "updated": "2026-12-20T16:28:24.999942"
 }
