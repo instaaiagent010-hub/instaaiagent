@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18167994007493777",
-    "topic": "Transparency is essential to institutional credibility",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 20,
-    "posted_at": 1794341064,
-    "scored": false
-  },
-  {
     "media_id": "17904966390398894",
     "topic": "BREAKING: Star India players swap franchises as MI and PBKS complete stunning trade ahead of IPL 2027 Auction",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 17,
     "posted_at": 1797788163,
+    "scored": false
+  },
+  {
+    "media_id": "17949923862385114",
+    "topic": "The courage to speak out and defend human rights",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 19,
+    "posted_at": 1797795109,
     "scored": false
   }
 ]
