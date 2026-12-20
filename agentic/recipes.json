@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18111641731914057",
-    "topic": "Policy predictability key to more foreign investment",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 9,
-    "posted_at": 1794391093,
-    "scored": false
-  },
-  {
     "media_id": "17888131821502682",
     "topic": "Sonia Gandhi’s memoir: Selective memory, convenient silences",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 19,
     "posted_at": 1797795285,
+    "scored": false
+  },
+  {
+    "media_id": "18020846081996385",
+    "topic": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 19,
+    "posted_at": 1797795372,
     "scored": false
   }
 ]
