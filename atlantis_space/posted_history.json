@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2016 xb2) aaj earth ke paas se guzrega — 131-292m",
     "spacex no longer needs nasa, and that's a problem for america's space agency",
     "ghostly cat’s head nebula lurks within sight of nasa’s hubble, webb",
     "send your name to titan aboard nasa’s dragonfly mission",
@@ -299,10 +298,10 @@
     "live coverage: arianespace to launch metop",
     "asteroid (2019 mg2) aaj earth ke paas se guzrega — 99-222m",
     "press event: nasa moon base fireside chat",
-    "nasa’s hubble data helps crack egg-shaped dwarf planet’s interior"
+    "nasa’s hubble data helps crack egg-shaped dwarf planet’s interior",
+    "nasa odyssey’s final images of mars show cratered landscape"
   ],
   "images": [
-    "https://images-assets.nasa.gov/image/art002e012632/art002e012632~large.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/LOGO_FLEXELLBlack.png?fit=1024%2C1024&ssl=1",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-81-reaches-south-georgia/iceberga8",
     "https://www.nasa.gov/wp-content/uploads/2026/10/image.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astronauts_work_image_20260521065007.jpg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBW"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBW",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg"
   ],
-  "updated": "2026-12-21T16:28:24.154951"
+  "updated": "2026-12-21T18:06:49.097235"
 }
