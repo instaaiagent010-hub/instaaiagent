@@ -1,6 +1,5 @@
 {
   "titles": [
-    "ghostly cat’s head nebula lurks within sight of nasa’s hubble, webb",
     "send your name to titan aboard nasa’s dragonfly mission",
     "nasa’s isam state of play: the industry standard for space servicing, assembly, and manufacturing",
     "nih",
@@ -299,10 +298,10 @@
     "press event: nasa moon base fireside chat",
     "nasa’s hubble data helps crack egg-shaped dwarf planet’s interior",
     "nasa odyssey’s final images of mars show cratered landscape",
-    "private companies will land astronauts on the moon. but who's calling the shots?"
+    "private companies will land astronauts on the moon. but who's calling the shots?",
+    "spacex super heavy booster heads to launch pad"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-81-reaches-south-georgia/iceberga8",
     "https://www.nasa.gov/wp-content/uploads/2026/10/image.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/09/galileo_satellite_navigation_constellation/2753",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/hera_s_first_view_of_the_separate_didymos_and_d",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astronauts_work_image_20260521065007.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBW",
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230.jpg"
+    "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230.jpg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
   ],
-  "updated": "2026-12-21T19:39:04.052282"
+  "updated": "2026-12-21T20:40:24.195766"
 }
