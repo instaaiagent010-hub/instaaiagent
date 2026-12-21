@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa university challenge ignites trajectory of drone entrepreneur",
     "arnab strikes india",
     "uk mod awards £15 million orbital warfare project to astroscale",
     "asteroid (2016 xb2) aaj earth ke paas se guzrega — 131-292m",
@@ -299,7 +298,8 @@
     "apod: 2026 december 20 – solstice: a year of california sunsets",
     "live coverage: spacex attempts full rocket recovery with starship flight 16",
     "apod: 2026 december 21 – ngc 1365: the great barred spiral galaxy",
-    "live coverage: arianespace to launch metop"
+    "live coverage: arianespace to launch metop",
+    "asteroid (2019 mg2) aaj earth ke paas se guzrega — 99-222m"
   ],
   "images": [
     "https://www.nasa.gov/wp-content/uploads/2026/10/mou10242026.jpg",
@@ -603,5 +603,5 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
   ],
-  "updated": "2026-12-21T09:14:45.364129"
+  "updated": "2026-12-21T11:21:03.236555"
 }
