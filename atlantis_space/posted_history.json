@@ -1,6 +1,5 @@
 {
   "titles": [
-    "arnab strikes india",
     "uk mod awards £15 million orbital warfare project to astroscale",
     "asteroid (2016 xb2) aaj earth ke paas se guzrega — 131-292m",
     "spacex no longer needs nasa, and that's a problem for america's space agency",
@@ -299,10 +298,10 @@
     "live coverage: spacex attempts full rocket recovery with starship flight 16",
     "apod: 2026 december 21 – ngc 1365: the great barred spiral galaxy",
     "live coverage: arianespace to launch metop",
-    "asteroid (2019 mg2) aaj earth ke paas se guzrega — 99-222m"
+    "asteroid (2019 mg2) aaj earth ke paas se guzrega — 99-222m",
+    "press event: nasa moon base fireside chat"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/mou10242026.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/testing_cristal_s_solar_panel_deployment/275905",
     "https://images-assets.nasa.gov/image/art002e012632/art002e012632~large.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/LOGO_FLEXELLBlack.png?fit=1024%2C1024&ssl=1",
@@ -601,7 +600,8 @@
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/18/png/epic_1b_20261218002713.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/astronauts_work_image_20260521065007.jpg"
   ],
-  "updated": "2026-12-21T11:21:03.236555"
+  "updated": "2026-12-21T13:21:04.499926"
 }
