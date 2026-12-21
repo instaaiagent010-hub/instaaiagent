@@ -1,6 +1,5 @@
 {
   "titles": [
-    "send your name to titan aboard nasa’s dragonfly mission",
     "nasa’s isam state of play: the industry standard for space servicing, assembly, and manufacturing",
     "nih",
     "vega island frozen in fright",
@@ -299,10 +298,10 @@
     "nasa’s hubble data helps crack egg-shaped dwarf planet’s interior",
     "nasa odyssey’s final images of mars show cratered landscape",
     "private companies will land astronauts on the moon. but who's calling the shots?",
-    "spacex super heavy booster heads to launch pad"
+    "spacex super heavy booster heads to launch pad",
+    "nasa ‘moon joy’ exhibit shares artemis ii with orlando travelers"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/image.jpg",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/09/galileo_satellite_navigation_constellation/2753",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/hera_s_first_view_of_the_separate_didymos_and_d",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/Logos.png?fit=1024%2C1024&ssl=1",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBW",
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2017/04/13-230.jpg",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg"
   ],
-  "updated": "2026-12-21T20:40:24.195766"
+  "updated": "2026-12-21T22:00:35.120430"
 }
