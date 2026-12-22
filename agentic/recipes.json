@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18156049471543744",
-    "topic": "INDIA needs Sonia Gandhi",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 10,
-    "posted_at": 1794478667,
-    "scored": false
-  },
-  {
     "media_id": "18133264945828527",
     "topic": "BREAKING: Rishabh Pant provides massive update amid injury concerns for NZ vs IND 2026 Test series",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 9,
     "posted_at": 1797931877,
+    "scored": false
+  },
+  {
+    "media_id": "17919541566281148",
+    "topic": "MEA says 63 Indians recruited into Russian army dead, warns against suspicious job offers",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 15,
+    "posted_at": 1797953231,
     "scored": false
   }
 ]
