@@ -1,6 +1,5 @@
 {
   "titles": [
-    "eva: us eva-101",
     "what happened this month at the european space agency? (october 2026)",
     "nasa’s james webb space telescope captures eerie cat’s head",
     "analysts find looming launch crisis is \"more severe\" than anticipated",
@@ -299,10 +298,10 @@
     "starship flight 16 lifts off, booster returns for a catch",
     "international space station down to one coolant loop after failure",
     "nasa reflects on roman’s first light",
-    "space out in the large magellanic cloud"
+    "space out in the large magellanic cloud",
+    "congress is no longer reaffirming the space launch system"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/the-land-of-the-standing-up-rocks/ch",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/10/galileo_ground_segment_to_be_modernised_for_nex",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_science_pro",
     "https://images-assets.nasa.gov/image/KSC-20261022-PH-SNC01_0001/KSC-20261022-PH-SNC01_0001~large.jpg",
@@ -601,7 +600,8 @@
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/20/png/epic_1b_20261220010436.png",
     "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/Screenshot-2026-12-21-231859.png",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg"
   ],
-  "updated": "2026-12-22T16:04:43.641862"
+  "updated": "2026-12-22T17:30:28.630653"
 }
