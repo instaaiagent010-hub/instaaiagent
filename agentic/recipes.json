@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18369053206301410",
-    "topic": "India news Live Updates, 13 November 2026: Severe air quality grips Delhi as AIIMS AQI hits 418",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 15,
-    "posted_at": 1794584831,
-    "scored": false
-  },
-  {
     "media_id": "18111775676257861",
     "topic": "Who is Mahli Beardman? Australia's 21-year-old fast bowler who created ODI history with record-breaking 6/24 on debut",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 9,
     "posted_at": 1798017296,
+    "scored": false
+  },
+  {
+    "media_id": "18131251639912529",
+    "topic": "A tariff reset for Bharat’s farms: Turning relief into export opportunity",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 9,
+    "posted_at": 1798017383,
     "scored": false
   }
 ]
