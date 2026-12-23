@@ -1,6 +1,5 @@
 {
   "titles": [
-    "spacex completes three static fires in three days for flight 15",
     "asteroid (2007 rv9) aaj earth ke paas se guzrega — 227-508m",
     "upcoming launch: kinetica 2 | spacesail polar group tbd?",
     "isaacman outlines artemis iii multi-launch checkout sequence and blue origin priority",
@@ -299,10 +298,10 @@
     "starship demonstrates full reusability on flight 16",
     "apod: 2026 december 23 – the missing corpse in snr g156.2+5.7",
     "double catch: historic milestone for spacex’s revolutionary starship launcher",
-    "sudden iss cooling loop failure prompts at least two evas this week"
+    "sudden iss cooling loop failure prompts at least two evas this week",
+    "nasa schedules emergency spacewalks for space station due to thermal issue"
   ],
   "images": [
-    "https://europeanspaceflight.com/wp-content/uploads/2026/10/UK-MOD-Awards-15-million-Orbital-Warfare-Project-to-Astroscal",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/spacex-nasa-slots.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/10/STScI-01M4BZ6G5147CKYXY9C9S",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/26/png/epic_1b_20261026005516.png",
@@ -601,7 +600,8 @@
     "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-    "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg"
+    "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg"
   ],
-  "updated": "2026-12-23T11:07:08.659294"
+  "updated": "2026-12-23T12:35:34.448972"
 }
