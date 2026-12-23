@@ -1,6 +1,5 @@
 {
   "titles": [
-    "isaacman outlines artemis iii multi-launch checkout sequence and blue origin priority",
     "canadian mda space secures €64 million iris2 antenna agreement",
     "asteroid 307493 (2002 xp90) aaj earth ke paas se guzrega — 514-1148m",
     "pennsylvania’s grand canyon",
@@ -299,10 +298,10 @@
     "sudden iss cooling loop failure prompts at least two evas this week",
     "nasa schedules emergency spacewalks for space station due to thermal issue",
     "asteroid 208023 (1999 aq10) aaj earth ke paas se guzrega — 208-466m",
-    "starship’s triumph in texas this week is a victory for nasa, too"
+    "starship’s triumph in texas this week is a victory for nasa, too",
+    "christmas in low earth orbit"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/10/STScI-01M4BZ6G5147CKYXY9C9S",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/26/png/epic_1b_20261026005516.png",
     "https://www.nasa.gov/wp-content/uploads/2026/10/27-10097-01a-hero-image-16-9-v02.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/03/isam-state-of-play.jpg",
@@ -601,7 +600,8 @@
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg"
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg",
+    "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
   ],
-  "updated": "2026-12-23T15:59:20.017196"
+  "updated": "2026-12-23T17:02:46.700297"
 }
