@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2007 rv9) aaj earth ke paas se guzrega — 227-508m",
     "upcoming launch: kinetica 2 | spacesail polar group tbd?",
     "isaacman outlines artemis iii multi-launch checkout sequence and blue origin priority",
     "canadian mda space secures €64 million iris2 antenna agreement",
@@ -299,7 +298,8 @@
     "apod: 2026 december 23 – the missing corpse in snr g156.2+5.7",
     "double catch: historic milestone for spacex’s revolutionary starship launcher",
     "sudden iss cooling loop failure prompts at least two evas this week",
-    "nasa schedules emergency spacewalks for space station due to thermal issue"
+    "nasa schedules emergency spacewalks for space station due to thermal issue",
+    "asteroid 208023 (1999 aq10) aaj earth ke paas se guzrega — 208-466m"
   ],
   "images": [
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/spacex-nasa-slots.jpg",
@@ -603,5 +603,5 @@
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg"
   ],
-  "updated": "2026-12-23T12:35:34.448972"
+  "updated": "2026-12-23T14:52:17.787015"
 }
