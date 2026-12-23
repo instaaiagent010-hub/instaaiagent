@@ -1,6 +1,5 @@
 {
   "titles": [
-    "upcoming launch: kinetica 2 | spacesail polar group tbd?",
     "isaacman outlines artemis iii multi-launch checkout sequence and blue origin priority",
     "canadian mda space secures €64 million iris2 antenna agreement",
     "asteroid 307493 (2002 xp90) aaj earth ke paas se guzrega — 514-1148m",
@@ -299,10 +298,10 @@
     "double catch: historic milestone for spacex’s revolutionary starship launcher",
     "sudden iss cooling loop failure prompts at least two evas this week",
     "nasa schedules emergency spacewalks for space station due to thermal issue",
-    "asteroid 208023 (1999 aq10) aaj earth ke paas se guzrega — 208-466m"
+    "asteroid 208023 (1999 aq10) aaj earth ke paas se guzrega — 208-466m",
+    "starship’s triumph in texas this week is a victory for nasa, too"
   ],
   "images": [
-    "https://cdn.arstechnica.net/wp-content/uploads/2026/10/spacex-nasa-slots.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/10/STScI-01M4BZ6G5147CKYXY9C9S",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/10/26/png/epic_1b_20261026005516.png",
     "https://www.nasa.gov/wp-content/uploads/2026/10/27-10097-01a-hero-image-16-9-v02.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
-    "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg"
+    "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447.jpg",
+    "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg"
   ],
-  "updated": "2026-12-23T14:52:17.787015"
+  "updated": "2026-12-23T15:59:20.017196"
 }
