@@ -1,6 +1,5 @@
 {
   "titles": [
-    "government spending on civil space topped $42 billion in fy2026",
     "esi supplying solar array components to missile defense programs",
     "live coverage: spacex to close out october with halloween eve falcon 9 launch",
     "spacex completes three static fires in three days for flight 15",
@@ -299,10 +298,10 @@
     "congress is no longer reaffirming the space launch system",
     "sparkwing is ready for geo:  first geostationary flight wing completed for swissto12’s hummingsat",
     "asteroid (2000 fx13) aaj earth ke paas se guzrega — 256-573m",
-    "starship demonstrates full reusability on flight 16"
+    "starship demonstrates full reusability on flight 16",
+    "apod: 2026 december 23 – the missing corpse in snr g156.2+5.7"
   ],
   "images": [
-    "https://images-assets.nasa.gov/image/KSC-20261022-PH-SNC01_0001/KSC-20261022-PH-SNC01_0001~large.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/10/usrc-gardner-ag3-team.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/arnab-strikes-india/typhoonarnab_vir",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/UK-MOD-Awards-15-million-Orbital-Warfare-Project-to-Astroscal",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
-    "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png"
+    "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png"
   ],
-  "updated": "2026-12-22T21:36:31.802503"
+  "updated": "2026-12-23T06:44:25.422241"
 }
