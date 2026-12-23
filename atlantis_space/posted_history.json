@@ -1,6 +1,5 @@
 {
   "titles": [
-    "esi supplying solar array components to missile defense programs",
     "live coverage: spacex to close out october with halloween eve falcon 9 launch",
     "spacex completes three static fires in three days for flight 15",
     "asteroid (2007 rv9) aaj earth ke paas se guzrega — 227-508m",
@@ -299,10 +298,10 @@
     "sparkwing is ready for geo:  first geostationary flight wing completed for swissto12’s hummingsat",
     "asteroid (2000 fx13) aaj earth ke paas se guzrega — 256-573m",
     "starship demonstrates full reusability on flight 16",
-    "apod: 2026 december 23 – the missing corpse in snr g156.2+5.7"
+    "apod: 2026 december 23 – the missing corpse in snr g156.2+5.7",
+    "double catch: historic milestone for spacex’s revolutionary starship launcher"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/usrc-gardner-ag3-team.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/arnab-strikes-india/typhoonarnab_vir",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/UK-MOD-Awards-15-million-Orbital-Warfare-Project-to-Astroscal",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/spacex-nasa-slots.jpg",
@@ -601,7 +600,8 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1",
     "https://s.w.org/images/core/emoji/16.0.1/72x72/2728.png",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png",
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg"
   ],
-  "updated": "2026-12-23T06:44:25.422241"
+  "updated": "2026-12-23T08:59:36.031907"
 }
