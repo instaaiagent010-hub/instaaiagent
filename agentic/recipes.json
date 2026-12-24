@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18086922515708448",
-    "topic": "Arjuna Award 2025: Who is Vidit Gujrathi? Know about Indian chess grandmaster's career, achievements",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 20,
-    "posted_at": 1794686882,
-    "scored": false
-  },
-  {
     "media_id": "17890163910652730",
     "topic": "No global consensus: India opposes UN call for death penalty moratorium",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 19,
     "posted_at": 1798139743,
+    "scored": false
+  },
+  {
+    "media_id": "18141909787787928",
+    "topic": "Breaking news live: India in talks with Japan to ease pathway for skilled workers, says Jaishankar",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 21,
+    "posted_at": 1798146008,
     "scored": false
   }
 ]
