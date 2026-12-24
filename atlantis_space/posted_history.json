@@ -1,6 +1,5 @@
 {
   "titles": [
-    "cubesat achieves challenging laser link to ground",
     "nasa’s hubble uncovers case of missing oxygen in nearby dwarf galaxies",
     "nasa invites media to northrop grumman crs-25 station resupply launch",
     "china releases timeline for lunar landing on the moon, targeting \"before 2030\"",
@@ -299,7 +298,8 @@
     "nasa’s moonfall lunar drones taking shape at jpl",
     "apod: 2026 december 24 – a christmas tree star cluster in x",
     "nasa orders emergency spacewalks to replace space station cooling system pump",
-    "nasa’s hubble telescope spots host star stripping planet’s atmosphere"
+    "nasa’s hubble telescope spots host star stripping planet’s atmosphere",
+    "asteroid 33342 (1998 wt24) aaj earth ke paas se guzrega — 662-1479m"
   ],
   "images": [
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Callisto-Ground-Qualification-Begins-at-Old-Diamant-Launch-Fa",
@@ -603,5 +603,5 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCG",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/png/epic_1b_20261222003634.png"
   ],
-  "updated": "2026-12-24T15:58:35.392121"
+  "updated": "2026-12-24T17:01:49.090614"
 }
