@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17966662089223631",
-    "topic": "India strongly rejects US commission's comments on jailed activist Sharjeel Imam",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 18,
-    "posted_at": 1794681260,
-    "scored": false
-  },
-  {
     "media_id": "18140653867645020",
     "topic": "OPINION | How arbitration certainty can unlock investment in India’s oil and gas sector",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 9,
     "posted_at": 1798103840,
+    "scored": false
+  },
+  {
+    "media_id": "17997330414082106",
+    "topic": "Breaking news live: India in talks with Japan to ease pathway for skilled workers, says Jaishankar",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 15,
+    "posted_at": 1798124891,
     "scored": false
   }
 ]
