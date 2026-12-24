@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid 307493 (2002 xp90) aaj earth ke paas se guzrega — 514-1148m",
     "pennsylvania’s grand canyon",
     "asteroid (2005 gu) aaj earth ke paas se guzrega — 262-586m",
     "cubesat achieves challenging laser link to ground",
@@ -299,10 +298,10 @@
     "asteroid 208023 (1999 aq10) aaj earth ke paas se guzrega — 208-466m",
     "starship’s triumph in texas this week is a victory for nasa, too",
     "christmas in low earth orbit",
-    "nasa’s moonfall lunar drones taking shape at jpl"
+    "nasa’s moonfall lunar drones taking shape at jpl",
+    "apod: 2026 december 24 – a christmas tree star cluster in x"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/03/isam-state-of-play.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/07/bps-goals-landscape-ppt-no-text.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/vega-island-frozen-in-fright/vegaisl",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26802/PIA26802.jpg",
@@ -601,7 +600,8 @@
     "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16.jpeg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/png/epic_1b_20261221005515.png"
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/png/epic_1b_20261221005515.png",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg"
   ],
-  "updated": "2026-12-23T21:03:46.109837"
+  "updated": "2026-12-24T06:54:55.758830"
 }
