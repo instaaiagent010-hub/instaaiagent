@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2005 gu) aaj earth ke paas se guzrega — 262-586m",
     "cubesat achieves challenging laser link to ground",
     "nasa’s hubble uncovers case of missing oxygen in nearby dwarf galaxies",
     "nasa invites media to northrop grumman crs-25 station resupply launch",
@@ -299,10 +298,10 @@
     "christmas in low earth orbit",
     "nasa’s moonfall lunar drones taking shape at jpl",
     "apod: 2026 december 24 – a christmas tree star cluster in x",
-    "nasa orders emergency spacewalks to replace space station cooling system pump"
+    "nasa orders emergency spacewalks to replace space station cooling system pump",
+    "nasa’s hubble telescope spots host star stripping planet’s atmosphere"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/vega-island-frozen-in-fright/vegaisl",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26802/PIA26802.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/10/Callisto-Ground-Qualification-Begins-at-Old-Diamant-Launch-Fa",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2026/10/what_happened_this_month_at_the_european_space_",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/21/png/epic_1b_20261221005515.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCG"
   ],
-  "updated": "2026-12-24T09:06:15.157308"
+  "updated": "2026-12-24T11:06:11.511239"
 }
