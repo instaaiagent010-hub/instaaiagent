@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17890073238688809",
-    "topic": "William and Kate to meet Modi as royal visit strengthens UK",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 19,
-    "posted_at": 1794769872,
-    "scored": false
-  },
-  {
     "media_id": "18140013580650710",
     "topic": "Pakistan gets GI tag for its basmati from Türkiye, but India stands to gain too",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 9,
     "posted_at": 1798191062,
+    "scored": false
+  },
+  {
+    "media_id": "18026649761952731",
+    "topic": "Ishan Kishan reflects on record-breaking 2026 and his national team comeback",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 15,
+    "posted_at": 1798211444,
     "scored": false
   }
 ]
