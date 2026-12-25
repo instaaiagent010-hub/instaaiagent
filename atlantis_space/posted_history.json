@@ -1,6 +1,5 @@
 {
   "titles": [
-    "china releases timeline for lunar landing on the moon, targeting \"before 2030\"",
     "tb 26-09 measured hammer",
     "launch preview: falcon 9 to launch ussf missions, china to launch internet satellites",
     "the pacific’s busy storm season",
@@ -299,10 +298,10 @@
     "nasa’s hubble telescope spots host star stripping planet’s atmosphere",
     "asteroid 33342 (1998 wt24) aaj earth ke paas se guzrega — 662-1479m",
     "nasa outlines moon base to mars plans in documentation; identifies technology gaps for lunar exploration",
-    "apod: 2026 december 25 – star forming region s106: the celestial snow angel"
+    "apod: 2026 december 25 – star forming region s106: the celestial snow angel",
+    "eva: us eva-103"
   ],
   "images": [
-    "https://www.nasa.gov/wp-content/uploads/2026/10/full-res-for-display.png",
     "https://cdn.arstechnica.net/wp-content/uploads/2026/10/falcon-9.jpeg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/10/Lindsay-1-300x256.jpg",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/ESI-Motion-Square-Logo-Blue-PNG.png?fit=969%2C1024&ssl=1",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCG",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/22/png/epic_1b_20261222003634.png",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C.jpeg",
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg"
   ],
-  "updated": "2026-12-25T11:17:38.153689"
+  "updated": "2026-12-25T12:35:28.342990"
 }
