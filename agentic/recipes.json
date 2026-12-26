@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18134870935690097",
-    "topic": "Imran Khan warns he may not return alive, seeks urgent medical care for himself and Bushra Bibi",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 17,
-    "posted_at": 1794850477,
-    "scored": false
-  },
-  {
     "media_id": "18174853906463120",
     "topic": "India joins US-led alliance to secure AI supply chains amid China tech rivalry",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 17,
     "posted_at": 1798307785,
+    "scored": false
+  },
+  {
+    "media_id": "18102771260465196",
+    "topic": "Amritpal Singh gets 3-day custody parole to attend Parliament's winter session for the first time",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 19,
+    "posted_at": 1798313918,
     "scored": false
   }
 ]
