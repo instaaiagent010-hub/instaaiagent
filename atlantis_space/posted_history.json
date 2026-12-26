@@ -1,6 +1,5 @@
 {
   "titles": [
-    "launch preview: falcon 9 to launch ussf missions, china to launch internet satellites",
     "the pacific’s busy storm season",
     "press event: nasa moon base: november 2026 update (nov. 7, 2026)",
     "asteroid (2013 fy13) aaj earth ke paas se guzrega — 205-459m",
@@ -299,10 +298,10 @@
     "nasa outlines moon base to mars plans in documentation; identifies technology gaps for lunar exploration",
     "apod: 2026 december 25 – star forming region s106: the celestial snow angel",
     "eva: us eva-103",
-    "upcoming launch: smart dragon 3 | geely constellation group 07?"
+    "upcoming launch: smart dragon 3 | geely constellation group 07?",
+    "apod: 2026 december 26 – starry night by jean-françois millet"
   ],
   "images": [
-    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/10/ESI-Motion-Square-Logo-Blue-PNG.png?fit=969%2C1024&ssl=1",
     "https://spaceflightnow.com/wp-content/uploads/2026/03/20260326-Vandy-Starlink-File-Photo.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Booster-22-Static-fire-scaled.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kinetica_2_firs_image_20260330153456.jpg",
@@ -601,7 +600,8 @@
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/us2520eva-52_image_20190318200748.jpeg",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223001751.png",
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg"
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg"
   ],
-  "updated": "2026-12-25T19:40:12.725086"
+  "updated": "2026-12-26T06:56:12.732617"
 }
