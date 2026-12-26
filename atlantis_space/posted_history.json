@@ -1,6 +1,5 @@
 {
   "titles": [
-    "the pacific’s busy storm season",
     "press event: nasa moon base: november 2026 update (nov. 7, 2026)",
     "asteroid (2013 fy13) aaj earth ke paas se guzrega — 205-459m",
     "nasa’s neil gehrels swift observatory to burn up this week after more than two decades in space",
@@ -299,7 +298,8 @@
     "apod: 2026 december 25 – star forming region s106: the celestial snow angel",
     "eva: us eva-103",
     "upcoming launch: smart dragon 3 | geely constellation group 07?",
-    "apod: 2026 december 26 – starry night by jean-françois millet"
+    "apod: 2026 december 26 – starry night by jean-françois millet",
+    "asteroid (2018 yv) aaj earth ke paas se guzrega — 88-198m"
   ],
   "images": [
     "https://spaceflightnow.com/wp-content/uploads/2026/03/20260326-Vandy-Starlink-File-Photo.jpg",
@@ -603,5 +603,5 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg"
   ],
-  "updated": "2026-12-26T06:56:12.732617"
+  "updated": "2026-12-26T08:57:27.635319"
 }
