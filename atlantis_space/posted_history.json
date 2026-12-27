@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2013 fy13) aaj earth ke paas se guzrega — 205-459m",
     "nasa’s neil gehrels swift observatory to burn up this week after more than two decades in space",
     "tb 26-10 printed circuit board assembly chip resistor body cracking",
     "simera sense and spacemanic to collaborate on a new complete dual",
@@ -299,10 +298,10 @@
     "upcoming launch: smart dragon 3 | geely constellation group 07?",
     "apod: 2026 december 26 – starry night by jean-françois millet",
     "asteroid (2018 yv) aaj earth ke paas se guzrega — 88-198m",
-    "live coverage: falcon 9 to launch 27 starlink satellites from the west coast after delays"
+    "live coverage: falcon 9 to launch 27 starlink satellites from the west coast after delays",
+    "apod: 2026 december 27: geminid meteors over the mangyu waterfall"
   ],
   "images": [
-    "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Booster-22-Static-fire-scaled.jpg",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kinetica_2_firs_image_20260330153456.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/10/NSF-2026-11-01-03-15-37-109-wmarked.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/Canadian-MDA-Space-Secures-64-Million-Euros-IRIS2-Antenna-Agr",
@@ -601,7 +600,8 @@
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/png/epic_1b_20261223001751.png",
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg"
   ],
-  "updated": "2026-12-26T19:54:50.918103"
+  "updated": "2026-12-27T06:47:22.331386"
 }
