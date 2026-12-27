@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18646970515060971",
-    "topic": "News Updates 16 11 2026 : SC orders CPCB to monitor Yamuna water quality, warns authorities of penalties",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 23,
-    "posted_at": 1794873577,
-    "scored": false
-  },
-  {
     "media_id": "18148842700582135",
     "topic": "Ramayana: Part 1 box office collection Day 12: Ranbir Kapoor-Yash starrer inches close to Rs 1,500 crore worldwide, Sout",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 18,
     "posted_at": 1798395622,
+    "scored": false
+  },
+  {
+    "media_id": "17971879182250295",
+    "topic": "Kiren Rijiju Challenges Congress to Debate Tribal Welfare Policies",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 18,
+    "posted_at": 1798395708,
     "scored": false
   }
 ]
