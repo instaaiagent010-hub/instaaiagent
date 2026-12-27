@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18174853906463120",
-    "topic": "India joins US-led alliance to secure AI supply chains amid China tech rivalry",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 22,
-    "posted_at": 1794868627,
-    "scored": false
-  },
-  {
     "media_id": "18034924115911092",
     "topic": "Do not cause ‘one’s own constitutional destruction’",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 19,
     "posted_at": 1798313918,
+    "scored": false
+  },
+  {
+    "media_id": "18142763788642862",
+    "topic": "India debates Tejas Mark 2 induction amid fighter squadron shortfall and rising challenges",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 9,
+    "posted_at": 1798363358,
     "scored": false
   }
 ]
