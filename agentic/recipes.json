@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18136163140663095",
-    "topic": "Telangana government prioritizes SC and ST welfare across key sectors",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 21,
-    "posted_at": 1795035648,
-    "scored": false
-  },
-  {
     "media_id": "17889377208501454",
     "topic": "Decoding The Green Pitches Of New Zealand: Is The Thick Grass Cover A Real Concern For India At Basin Reserve?",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 22,
     "posted_at": 1798582038,
+    "scored": false
+  },
+  {
+    "media_id": "17919348384288888",
+    "topic": "Chinakuri Tragedy: Why India Must Build Its Own Mine Rescue Expertise",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 22,
+    "posted_at": 1798582126,
     "scored": false
   }
 ]
