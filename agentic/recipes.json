@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18189412672420022",
-    "topic": "Another blood pressure medication recalled. Is Florida impacted?",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 20,
-    "posted_at": 1795035456,
-    "scored": false
-  },
-  {
     "media_id": "18039601961852073",
     "topic": "Fact Check: Real AND AI-Generated Details In Trump Post About Markwayne Mullin's...",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "reel",
     "hour": 20,
     "posted_at": 1798576173,
+    "scored": false
+  },
+  {
+    "media_id": "18086431274440588",
+    "topic": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 20,
+    "posted_at": 1798576261,
     "scored": false
   }
 ]
