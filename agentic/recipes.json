@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17923756005460121",
-    "topic": "BREAKING: Multiple India star batters suffer drop in ICC rankings after NZ vs IND 2026 ODIs",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 17,
-    "posted_at": 1795023335,
-    "scored": false
-  },
-  {
     "media_id": "18199404994401708",
     "topic": "Breaking down all the outfits Kate Middleton wore during her 2026 India trip",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 10,
     "posted_at": 1798538522,
+    "scored": false
+  },
+  {
+    "media_id": "18086057702724370",
+    "topic": "India's auto industry hits record sales! What changes in 2027? | CAFE-3, EVs & new cars",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 16,
+    "posted_at": 1798560398,
     "scored": false
   }
 ]
