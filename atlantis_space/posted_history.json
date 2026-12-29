@@ -1,6 +1,5 @@
 {
   "titles": [
-    "building a ‘highway to the moon and back’ with winnie lai",
     "ohb awarded €554 million contract for next-gen sentinel-3 satellite",
     "hubble learns galactic history from stars",
     "blue origin unveils new glenn gs3 third stage and northstar booster engine",
@@ -299,10 +298,10 @@
     "upcoming launch: h3-30 | igs optical time diversification 1",
     "scotland reaches milestone in development of spaceport 1 launch facility",
     "dramatic, colorful scene in orion a",
-    "sls for artemis iii heads to pad for testing"
+    "sls for artemis iii heads to pad for testing",
+    "as it happened: third spacewalk to complete repairs to space station cooling system"
   ],
   "images": [
-    "https://spaceflightnow.com/wp-content/uploads/2026/11/Swift_in_space_11.jpg",
     "https://www.nasa.gov/wp-content/uploads/2015/04/tb-26-10-fig-1.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/simera-space.png?fit=1024%2C1024&ssl=1",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/ic342.png",
@@ -601,7 +600,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Laun",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227010436.png",
     "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
-    "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg"
+    "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg"
   ],
-  "updated": "2026-12-29T21:10:02.005983"
+  "updated": "2026-12-29T22:07:01.180047"
 }
