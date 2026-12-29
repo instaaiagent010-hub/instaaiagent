@@ -1,6 +1,5 @@
 {
   "titles": [
-    "asteroid (2005 ew169) aaj earth ke paas se guzrega — 311-695m",
     "building a ‘highway to the moon and back’ with winnie lai",
     "ohb awarded €554 million contract for next-gen sentinel-3 satellite",
     "hubble learns galactic history from stars",
@@ -299,10 +298,10 @@
     "rollout: artemis iii sls wet dress rehearsal rollout",
     "upcoming launch: h3-30 | igs optical time diversification 1",
     "scotland reaches milestone in development of spaceport 1 launch facility",
-    "dramatic, colorful scene in orion a"
+    "dramatic, colorful scene in orion a",
+    "sls for artemis iii heads to pad for testing"
   ],
   "images": [
-    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/artemis_moon_mi_image_20240106103748.png",
     "https://spaceflightnow.com/wp-content/uploads/2026/11/Swift_in_space_11.jpg",
     "https://www.nasa.gov/wp-content/uploads/2015/04/tb-26-10-fig-1.png",
     "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/simera-space.png?fit=1024%2C1024&ssl=1",
@@ -601,7 +600,8 @@
     "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg",
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Laun",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/27/png/epic_1b_20261227010436.png",
-    "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+    "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg"
   ],
-  "updated": "2026-12-29T17:45:52.208479"
+  "updated": "2026-12-29T19:26:38.921921"
 }
