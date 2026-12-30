@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18137369122783344",
-    "topic": "Rupee Today: Indian Currency Touches 7-Month High, Closes At 93.33 Vs Dollar Amid FPI Inflows, Lower Oil Prices",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 21,
-    "posted_at": 1795122525,
-    "scored": false
-  },
-  {
     "media_id": "18118822754023766",
     "topic": "Divorced abroad, still married in India: Why Indian law needs to address limping marriages",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 23,
     "posted_at": 1798671668,
+    "scored": false
+  },
+  {
+    "media_id": "17967979473266235",
+    "topic": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 23,
+    "posted_at": 1798671759,
     "scored": false
   }
 ]
