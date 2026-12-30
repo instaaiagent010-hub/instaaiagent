@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18131270227880891",
-    "topic": "Higher fees ‘small price to pay’ over securing $1.5bn pensions",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 16,
-    "posted_at": 1795107597,
-    "scored": false
-  },
-  {
     "media_id": "18121134209124764",
     "topic": "LiveLaw Breaking News Alerts: 19 November 2026",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 9,
     "posted_at": 1798624436,
+    "scored": false
+  },
+  {
+    "media_id": "18011644424791963",
+    "topic": "India not yet ready for crypto rules: Parliament panel",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "reel",
+    "hour": 9,
+    "posted_at": 1798624542,
     "scored": false
   }
 ]
