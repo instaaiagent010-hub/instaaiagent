@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "17928700074441958",
-    "topic": "Rupee Strength May Become India's Challenge In FY28, Says CEA V Anantha Nageswaran",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 21,
-    "posted_at": 1795122439,
-    "scored": false
-  },
-  {
     "media_id": "18137369122783344",
     "topic": "Rupee Today: Indian Currency Touches 7-Month High, Closes At 93.33 Vs Dollar Amid FPI Inflows, Lower Oil Prices",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 21,
     "posted_at": 1798666872,
+    "scored": false
+  },
+  {
+    "media_id": "17919503808665646",
+    "topic": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 23,
+    "posted_at": 1798671668,
     "scored": false
   }
 ]
