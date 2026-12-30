@@ -1,6 +1,5 @@
 {
   "titles": [
-    "hubble learns galactic history from stars",
     "blue origin unveils new glenn gs3 third stage and northstar booster engine",
     "taking a gander at utah’s goosenecks",
     "avio scales back demonstrator programme amid technical challenges",
@@ -299,10 +298,10 @@
     "dramatic, colorful scene in orion a",
     "sls for artemis iii heads to pad for testing",
     "as it happened: third spacewalk to complete repairs to space station cooling system",
-    "successful spacewalk complete; replacement coolant pump up and running"
+    "successful spacewalk complete; replacement coolant pump up and running",
+    "iss cooling loop b back in operation"
   ],
   "images": [
-    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/simera-space.png?fit=1024%2C1024&ssl=1",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/ic342.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/before-the-dawn-in-america%E2%80%99s",
     "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2026/11/removing_metop-sg-b1_from_its_transport_contain",
@@ -601,7 +600,8 @@
     "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
     "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
     "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
-    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg"
+    "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
+    "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg"
   ],
-  "updated": "2026-12-30T07:32:45.055785"
+  "updated": "2026-12-30T09:39:18.262062"
 }
