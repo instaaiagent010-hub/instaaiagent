@@ -1,6 +1,5 @@
 {
   "titles": [
-    "avio scales back demonstrator programme amid technical challenges",
     "asteroid (2001 kf54) aaj earth ke paas se guzrega — 290-649m",
     "starship flight 15, a dual catch attempt, awaits faa green light",
     "ast spacemobile is so desperate for launch they're building their own rocket",
@@ -299,10 +298,10 @@
     "successful spacewalk complete; replacement coolant pump up and running",
     "iss cooling loop b back in operation",
     "spacex unveils 605-satellite lunarlink network for moon and cislunar space",
-    "asteroid 5693 (1993 ea) aaj earth ke paas se guzrega — 1171-2618m"
+    "asteroid 5693 (1993 ea) aaj earth ke paas se guzrega — 1171-2618m",
+    "wet dress rehearsal: artemis iii wet dress rehearsal"
   ],
   "images": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/articles/2026/ozone_geos5_20260918_hires.jpg",
     "https://spacepolicyonline.com/wp-content/uploads/2026/11/Jeffries-Nov-3-2026-CSPAN-300x168.jpg",
     "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/exomars-trace-gas-orbiter-1-scaled.webp",
@@ -601,7 +600,8 @@
     "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
     "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
     "https://www.nasa.gov/wp-content/uploads/2023/03/bennu-osiris-rex-1041.jpg",
-    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/png/epic_1b_20261228005515.png"
+    "https://epic.gsfc.nasa.gov/archive/natural/2026/12/28/png/epic_1b_20261228005515.png",
+    "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/artemis_ii_roll_image_20260127022614.jpg"
   ],
-  "updated": "2026-12-30T16:29:13.488682"
+  "updated": "2026-12-30T17:36:36.574227"
 }
