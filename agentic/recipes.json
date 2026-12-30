@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18115349677882122",
-    "topic": "Breaking: One UI 9.5 beta is rolling out to Galaxy S26 series right now",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 10,
-    "posted_at": 1795170581,
-    "scored": false
-  },
-  {
     "media_id": "18075750533770031",
     "topic": "Stock Market Today: Dow, S&P 500 Futures Rise as Wall Street Awaits Anthropic's ...",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 23,
     "posted_at": 1798671845,
+    "scored": false
+  },
+  {
+    "media_id": "18438035173151101",
+    "topic": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 23,
+    "posted_at": 1798671932,
     "scored": false
   }
 ]
