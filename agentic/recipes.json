@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18349649464255414",
-    "topic": "Supreme Court flags health risks of marriages between close relatives, seeks Centre's response",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "reel",
-    "hour": 10,
-    "posted_at": 1795170784,
-    "scored": false
-  },
-  {
     "media_id": "18036285077855086",
     "topic": "India now a rich country, but poor with sanitation: SC seeks action on waste crisis",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 10,
     "posted_at": 1798711213,
+    "scored": false
+  },
+  {
+    "media_id": "18046113887894318",
+    "topic": "At least 60 feared dead in avalanche in Indian-administered Kashmir",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 10,
+    "posted_at": 1798711303,
     "scored": false
   }
 ]
