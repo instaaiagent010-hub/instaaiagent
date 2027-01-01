@@ -1,6 +1,5 @@
 {
   "titles": [
-    "nasa announces search for new astronauts",
     "nasa seeks next generation of explorers to join astronaut corps",
     "nasa’s moon base plan gains a promise",
     "nasa awards moon base transportation, technology, science projects",
@@ -299,10 +298,10 @@
     "czech satellite turns to vega c after planned falcon 9 flight falls through",
     "asteroid (2016 ao9) aaj earth ke paas se guzrega — 92-206m",
     "what’s up: january 2027 skywatching tips from nasa",
-    "trump signs 2026 nasa authorization into law"
+    "trump signs 2026 nasa authorization into law",
+    "apod – 2027 january 1: an atlas of the southern summer sky"
   ],
   "images": [
-    "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/space-minds-podcast-auriga-2000-1500.jpg?fit=1024%2C768&ssl=1",
     "https://europeanspaceflight.com/wp-content/uploads/2026/11/OHB-Wins-554-Million-Euros-ESA-Contract-for-Next-Gen-Sentinel",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/11/03/png/epic_1b_20261103003634.png",
@@ -601,7 +600,8 @@
     "https://europeanspaceflight.com/wp-content/uploads/2026/12/Czech-Satellite-Turns-to-Vega-C-After-Planned-Falcon-9-Flight",
     "https://epic.gsfc.nasa.gov/archive/natural/2026/12/29/png/epic_1b_20261229003633.png",
     "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireb",
-    "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg"
+    "https://pbs.twimg.com/profile_images/548027983/Website_logo_400x400.jpg",
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg"
   ],
-  "updated": "2026-12-31T21:45:51.514811"
+  "updated": "2027-01-01T07:56:50.101818"
 }
