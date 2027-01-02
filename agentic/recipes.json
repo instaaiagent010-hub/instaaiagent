@@ -1,15 +1,5 @@
 [
   {
-    "media_id": "18117714572123031",
-    "topic": "There’s No Pilot At The Controls: Why Canadian Citizenship Must Be A Constitutional Right",
-    "hook_idx": -1,
-    "voice": "",
-    "type": "photo",
-    "hour": 10,
-    "posted_at": 1795342603,
-    "scored": false
-  },
-  {
     "media_id": "17869115499678474",
     "topic": "UP polls: SP forms panel for seat talks with INDIA bloc",
     "hook_idx": -1,
@@ -2997,6 +2987,16 @@
     "type": "photo",
     "hour": 14,
     "posted_at": 1798901977,
+    "scored": false
+  },
+  {
+    "media_id": "17951455674381643",
+    "topic": "2026 was India's hottest year on record, breaking a 125-year temperature record",
+    "hook_idx": -1,
+    "voice": "",
+    "type": "photo",
+    "hour": 18,
+    "posted_at": 1798915989,
     "scored": false
   }
 ]
